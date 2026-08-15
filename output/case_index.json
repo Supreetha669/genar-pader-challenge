@@ -1,0 +1,7170 @@
+[
+  {
+    "case_id": 24780403,
+    "primary_reaction": "Deficiency anaemia",
+    "serious": "serious",
+    "received": "2024-12-27",
+    "country": "italy"
+  },
+  {
+    "case_id": 24780599,
+    "primary_reaction": "Coma",
+    "serious": "serious",
+    "received": "2024-12-27",
+    "country": "france"
+  },
+  {
+    "case_id": 24780680,
+    "primary_reaction": "Acute kidney injury",
+    "serious": "serious",
+    "received": "2024-12-27",
+    "country": "france"
+  },
+  {
+    "case_id": 24784771,
+    "primary_reaction": "Muscle spasms",
+    "serious": "serious",
+    "received": "2024-12-28",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 24784845,
+    "primary_reaction": "Anxiety",
+    "serious": "serious",
+    "received": "2024-12-28",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 24784920,
+    "primary_reaction": "Genital burning sensation",
+    "serious": "serious",
+    "received": "2024-12-28",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 24784985,
+    "primary_reaction": "Pemphigoid",
+    "serious": "serious",
+    "received": "2024-12-28",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 24784989,
+    "primary_reaction": "Drug interaction",
+    "serious": "serious",
+    "received": "2024-12-28",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 24787006,
+    "primary_reaction": "Bradycardia",
+    "serious": "serious",
+    "received": "2024-12-30",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 24787240,
+    "primary_reaction": "Muscle spasms",
+    "serious": "serious",
+    "received": "2024-12-30",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 24787307,
+    "primary_reaction": "Cardiac arrest",
+    "serious": "serious",
+    "received": "2024-12-30",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 24787627,
+    "primary_reaction": "Acidosis",
+    "serious": "serious",
+    "received": "2024-12-30",
+    "country": "italy"
+  },
+  {
+    "case_id": 24788122,
+    "primary_reaction": "Condition aggravated",
+    "serious": "serious",
+    "received": "2024-12-30",
+    "country": "italy"
+  },
+  {
+    "case_id": 24791327,
+    "primary_reaction": "Cardiac failure",
+    "serious": "serious",
+    "received": "2024-12-31",
+    "country": "france"
+  },
+  {
+    "case_id": 24791598,
+    "primary_reaction": "Hepatic cytolysis",
+    "serious": "serious",
+    "received": "2024-12-31",
+    "country": "france"
+  },
+  {
+    "case_id": 24791831,
+    "primary_reaction": "Cardiogenic shock",
+    "serious": "serious",
+    "received": "2024-12-31",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 24792345,
+    "primary_reaction": "Atrioventricular block",
+    "serious": "serious",
+    "received": "2024-12-31",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 24792691,
+    "primary_reaction": "Pseudoporphyria",
+    "serious": "serious",
+    "received": "2024-12-31",
+    "country": "france"
+  },
+  {
+    "case_id": 24792889,
+    "primary_reaction": "Cardiac failure",
+    "serious": "serious",
+    "received": "2024-12-31",
+    "country": "spain"
+  },
+  {
+    "case_id": 24793431,
+    "primary_reaction": "Dyskinesia",
+    "serious": "serious",
+    "received": "2024-12-31",
+    "country": "france"
+  },
+  {
+    "case_id": 24795574,
+    "primary_reaction": "Cardiac failure congestive",
+    "serious": "serious",
+    "received": "2024-12-31",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 24795755,
+    "primary_reaction": "Acute kidney injury",
+    "serious": "serious",
+    "received": "2025-01-01",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 24796067,
+    "primary_reaction": "Leg amputation",
+    "serious": "serious",
+    "received": "2025-01-01",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 24796224,
+    "primary_reaction": "Dyskinesia",
+    "serious": "serious",
+    "received": "2025-01-01",
+    "country": "france"
+  },
+  {
+    "case_id": 24798336,
+    "primary_reaction": "Craniocerebral injury",
+    "serious": "serious",
+    "received": "2025-01-02",
+    "country": "spain"
+  },
+  {
+    "case_id": 24802877,
+    "primary_reaction": "Acute kidney injury",
+    "serious": "serious",
+    "received": "2025-01-03",
+    "country": "france"
+  },
+  {
+    "case_id": 24803041,
+    "primary_reaction": "Hyponatraemia",
+    "serious": "serious",
+    "received": "2025-01-03",
+    "country": "spain"
+  },
+  {
+    "case_id": 24803117,
+    "primary_reaction": "Hepatic enzyme increased",
+    "serious": "serious",
+    "received": "2025-01-03",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 24803128,
+    "primary_reaction": "Haematemesis",
+    "serious": "serious",
+    "received": "2025-01-03",
+    "country": "spain"
+  },
+  {
+    "case_id": 24803463,
+    "primary_reaction": "Hepatic cytolysis",
+    "serious": "serious",
+    "received": "2025-01-03",
+    "country": "france"
+  },
+  {
+    "case_id": 24806665,
+    "primary_reaction": "Foetal growth restriction",
+    "serious": "serious",
+    "received": "2025-01-04",
+    "country": "france"
+  },
+  {
+    "case_id": 24806776,
+    "primary_reaction": "Drug ineffective",
+    "serious": "serious",
+    "received": "2025-01-04",
+    "country": "poland"
+  },
+  {
+    "case_id": 24806812,
+    "primary_reaction": "Disturbance in attention",
+    "serious": "serious",
+    "received": "2025-01-04",
+    "country": "germany"
+  },
+  {
+    "case_id": 24806832,
+    "primary_reaction": "Cardio-respiratory arrest",
+    "serious": "serious",
+    "received": "2025-01-04",
+    "country": "portugal"
+  },
+  {
+    "case_id": 24807274,
+    "primary_reaction": "BRASH syndrome",
+    "serious": "serious",
+    "received": "2025-01-05",
+    "country": "portugal"
+  },
+  {
+    "case_id": 24809124,
+    "primary_reaction": "Chest discomfort",
+    "serious": "serious",
+    "received": "2025-01-06",
+    "country": "italy"
+  },
+  {
+    "case_id": 24812900,
+    "primary_reaction": "Dilated cardiomyopathy",
+    "serious": "serious",
+    "received": "2025-01-07",
+    "country": "france"
+  },
+  {
+    "case_id": 24812977,
+    "primary_reaction": "Intentional overdose",
+    "serious": "serious",
+    "received": "2025-01-07",
+    "country": "germany"
+  },
+  {
+    "case_id": 24813208,
+    "primary_reaction": "Urostomy complication",
+    "serious": "serious",
+    "received": "2025-01-07",
+    "country": "germany"
+  },
+  {
+    "case_id": 24813219,
+    "primary_reaction": "Pancytopenia",
+    "serious": "serious",
+    "received": "2025-01-07",
+    "country": "france"
+  },
+  {
+    "case_id": 24813415,
+    "primary_reaction": "Cutaneous vasculitis",
+    "serious": "serious",
+    "received": "2025-01-07",
+    "country": "france"
+  },
+  {
+    "case_id": 24815412,
+    "primary_reaction": "Bradycardia foetal",
+    "serious": "serious",
+    "received": "2025-01-07",
+    "country": "france"
+  },
+  {
+    "case_id": 24816890,
+    "primary_reaction": "Hepatic cytolysis",
+    "serious": "serious",
+    "received": "2025-01-07",
+    "country": "france"
+  },
+  {
+    "case_id": 24822547,
+    "primary_reaction": "Symptom masked",
+    "serious": "serious",
+    "received": "2025-01-09",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 24823024,
+    "primary_reaction": "Gastric ulcer",
+    "serious": "serious",
+    "received": "2025-01-09",
+    "country": "germany"
+  },
+  {
+    "case_id": 24828530,
+    "primary_reaction": "Altered state of consciousness",
+    "serious": "serious",
+    "received": "2025-01-10",
+    "country": "france"
+  },
+  {
+    "case_id": 24828871,
+    "primary_reaction": "Asthenia",
+    "serious": "serious",
+    "received": "2025-01-10",
+    "country": "spain"
+  },
+  {
+    "case_id": 24833163,
+    "primary_reaction": "Hypoglycaemia",
+    "serious": "serious",
+    "received": "2025-01-11",
+    "country": "france"
+  },
+  {
+    "case_id": 24833191,
+    "primary_reaction": "Cognitive disorder",
+    "serious": "serious",
+    "received": "2025-01-11",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 24833204,
+    "primary_reaction": "Arthralgia",
+    "serious": "serious",
+    "received": "2025-01-11",
+    "country": "germany"
+  },
+  {
+    "case_id": 24833425,
+    "primary_reaction": "Diarrhoea",
+    "serious": "serious",
+    "received": "2025-01-12",
+    "country": "italy"
+  },
+  {
+    "case_id": 24834918,
+    "primary_reaction": "Cerebral haemorrhage",
+    "serious": "serious",
+    "received": "2025-01-13",
+    "country": "germany"
+  },
+  {
+    "case_id": 24835358,
+    "primary_reaction": "Cerebral haemorrhage",
+    "serious": "serious",
+    "received": "2025-01-13",
+    "country": "germany"
+  },
+  {
+    "case_id": 24843792,
+    "primary_reaction": "Cerebral haemorrhage",
+    "serious": "serious",
+    "received": "2025-01-15",
+    "country": "italy"
+  },
+  {
+    "case_id": 24847678,
+    "primary_reaction": "Confusional state",
+    "serious": "serious",
+    "received": "2025-01-16",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 24847955,
+    "primary_reaction": "Coma",
+    "serious": "serious",
+    "received": "2025-01-16",
+    "country": "france"
+  },
+  {
+    "case_id": 24853075,
+    "primary_reaction": "Muscle spasms",
+    "serious": "serious",
+    "received": "2025-01-16",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 24853349,
+    "primary_reaction": "Acute kidney injury",
+    "serious": "serious",
+    "received": "2025-01-17",
+    "country": "france"
+  },
+  {
+    "case_id": 24855113,
+    "primary_reaction": "Acute kidney injury",
+    "serious": "serious",
+    "received": "2025-01-17",
+    "country": "france"
+  },
+  {
+    "case_id": 24858691,
+    "primary_reaction": "Dizziness",
+    "serious": "serious",
+    "received": "2025-01-18",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 24858708,
+    "primary_reaction": "Intermenstrual bleeding",
+    "serious": "serious",
+    "received": "2025-01-18",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 24858723,
+    "primary_reaction": "Ischaemic stroke",
+    "serious": "serious",
+    "received": "2025-01-18",
+    "country": "france"
+  },
+  {
+    "case_id": 24858756,
+    "primary_reaction": "Acute kidney injury",
+    "serious": "serious",
+    "received": "2025-01-18",
+    "country": "RO"
+  },
+  {
+    "case_id": 24860343,
+    "primary_reaction": "Neuropathy peripheral",
+    "serious": "serious",
+    "received": "2025-01-20",
+    "country": "france"
+  },
+  {
+    "case_id": 24860802,
+    "primary_reaction": "Dermatitis exfoliative generalised",
+    "serious": "serious",
+    "received": "2025-01-20",
+    "country": "italy"
+  },
+  {
+    "case_id": 24860813,
+    "primary_reaction": "Drug ineffective",
+    "serious": "serious",
+    "received": "2025-01-20",
+    "country": "canada"
+  },
+  {
+    "case_id": 24861349,
+    "primary_reaction": "Cholestasis",
+    "serious": "serious",
+    "received": "2025-01-20",
+    "country": "france"
+  },
+  {
+    "case_id": 24864994,
+    "primary_reaction": "Orthostatic hypotension",
+    "serious": "serious",
+    "received": "2025-01-21",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 24865163,
+    "primary_reaction": "Atrioventricular block complete",
+    "serious": "serious",
+    "received": "2025-01-21",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 24865641,
+    "primary_reaction": "Fall",
+    "serious": "serious",
+    "received": "2025-01-21",
+    "country": "france"
+  },
+  {
+    "case_id": 24865801,
+    "primary_reaction": "Chronic obstructive pulmonary disease",
+    "serious": "serious",
+    "received": "2025-01-21",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 24866816,
+    "primary_reaction": "Pulmonary embolism",
+    "serious": "serious",
+    "received": "2025-01-21",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 24871166,
+    "primary_reaction": "Hypocalcaemia",
+    "serious": "serious",
+    "received": "2025-01-22",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 24871216,
+    "primary_reaction": "Atrial fibrillation",
+    "serious": "serious",
+    "received": "2025-01-22",
+    "country": "france"
+  },
+  {
+    "case_id": 24872990,
+    "primary_reaction": "Anaemia",
+    "serious": "serious",
+    "received": "2025-01-22",
+    "country": "belgium"
+  },
+  {
+    "case_id": 24876245,
+    "primary_reaction": "Alopecia",
+    "serious": "serious",
+    "received": "2025-01-23",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 24887289,
+    "primary_reaction": "Hyperkalaemia",
+    "serious": "serious",
+    "received": "2025-01-27",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 24887406,
+    "primary_reaction": "Bronchopulmonary aspergillosis",
+    "serious": "serious",
+    "received": "2025-01-27",
+    "country": "france"
+  },
+  {
+    "case_id": 24887784,
+    "primary_reaction": "Altered state of consciousness",
+    "serious": "serious",
+    "received": "2025-01-27",
+    "country": "france"
+  },
+  {
+    "case_id": 24888230,
+    "primary_reaction": "Hypotension",
+    "serious": "serious",
+    "received": "2025-01-27",
+    "country": "france"
+  },
+  {
+    "case_id": 24888268,
+    "primary_reaction": "Clostridium difficile colitis",
+    "serious": "serious",
+    "received": "2025-01-27",
+    "country": "france"
+  },
+  {
+    "case_id": 24888443,
+    "primary_reaction": "Hypoacusis",
+    "serious": "serious",
+    "received": "2025-01-27",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 24892198,
+    "primary_reaction": "Gastric ischaemia",
+    "serious": "serious",
+    "received": "2025-01-28",
+    "country": "france"
+  },
+  {
+    "case_id": 24893439,
+    "primary_reaction": "Acute kidney injury",
+    "serious": "serious",
+    "received": "2025-01-28",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 24898140,
+    "primary_reaction": "Confusional state",
+    "serious": "serious",
+    "received": "2025-01-29",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 24898322,
+    "primary_reaction": "Gouty arthritis",
+    "serious": "serious",
+    "received": "2025-01-29",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 24902753,
+    "primary_reaction": "Foetal exposure during pregnancy",
+    "serious": "serious",
+    "received": "2025-01-30",
+    "country": "germany"
+  },
+  {
+    "case_id": 24902758,
+    "primary_reaction": "Anaphylactic reaction",
+    "serious": "serious",
+    "received": "2025-01-30",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 24907505,
+    "primary_reaction": "Acute kidney injury",
+    "serious": "serious",
+    "received": "2025-01-31",
+    "country": "france"
+  },
+  {
+    "case_id": 24907834,
+    "primary_reaction": "Urinary incontinence",
+    "serious": "serious",
+    "received": "2025-01-31",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 24908264,
+    "primary_reaction": "Acute kidney injury",
+    "serious": "serious",
+    "received": "2025-01-31",
+    "country": "france"
+  },
+  {
+    "case_id": 24908454,
+    "primary_reaction": "Congenital aplasia",
+    "serious": "serious",
+    "received": "2025-01-31",
+    "country": "france"
+  },
+  {
+    "case_id": 24908666,
+    "primary_reaction": "Melaena",
+    "serious": "serious",
+    "received": "2025-01-31",
+    "country": "italy"
+  },
+  {
+    "case_id": 24908919,
+    "primary_reaction": "Anaemia",
+    "serious": "serious",
+    "received": "2025-01-31",
+    "country": "italy"
+  },
+  {
+    "case_id": 24909030,
+    "primary_reaction": "Atrial fibrillation",
+    "serious": "serious",
+    "received": "2025-01-31",
+    "country": "italy"
+  },
+  {
+    "case_id": 24909055,
+    "primary_reaction": "Acute kidney injury",
+    "serious": "serious",
+    "received": "2025-01-31",
+    "country": "france"
+  },
+  {
+    "case_id": 24913162,
+    "primary_reaction": "Subarachnoid haemorrhage",
+    "serious": "serious",
+    "received": "2025-02-01",
+    "country": "france"
+  },
+  {
+    "case_id": 24913316,
+    "primary_reaction": "Acute kidney injury",
+    "serious": "serious",
+    "received": "2025-02-01",
+    "country": "france"
+  },
+  {
+    "case_id": 24913394,
+    "primary_reaction": "Drug ineffective",
+    "serious": "serious",
+    "received": "2025-02-01",
+    "country": "spain"
+  },
+  {
+    "case_id": 24915088,
+    "primary_reaction": "Acute myocardial infarction",
+    "serious": "serious",
+    "received": "2025-02-03",
+    "country": "spain"
+  },
+  {
+    "case_id": 24915494,
+    "primary_reaction": "Sinus arrest",
+    "serious": "serious",
+    "received": "2025-02-03",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 24919026,
+    "primary_reaction": "Cognitive disorder",
+    "serious": "serious",
+    "received": "2025-02-04",
+    "country": "spain"
+  },
+  {
+    "case_id": 24919227,
+    "primary_reaction": "Asthenia",
+    "serious": "serious",
+    "received": "2025-02-04",
+    "country": "france"
+  },
+  {
+    "case_id": 24920583,
+    "primary_reaction": "Electrocardiogram QT prolonged",
+    "serious": "serious",
+    "received": "2025-02-04",
+    "country": "france"
+  },
+  {
+    "case_id": 24921420,
+    "primary_reaction": "Febrile bone marrow aplasia",
+    "serious": "serious",
+    "received": "2025-02-04",
+    "country": "france"
+  },
+  {
+    "case_id": 24921475,
+    "primary_reaction": "Autoimmune myositis",
+    "serious": "serious",
+    "received": "2025-02-04",
+    "country": "france"
+  },
+  {
+    "case_id": 24925730,
+    "primary_reaction": "Orthostatic hypotension",
+    "serious": "serious",
+    "received": "2025-02-04",
+    "country": "france"
+  },
+  {
+    "case_id": 24927026,
+    "primary_reaction": "Drug ineffective",
+    "serious": "serious",
+    "received": "2025-02-05",
+    "country": "spain"
+  },
+  {
+    "case_id": 24928144,
+    "primary_reaction": "Ankle fracture",
+    "serious": "serious",
+    "received": "2025-02-05",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 24935168,
+    "primary_reaction": "Acute kidney injury",
+    "serious": "serious",
+    "received": "2025-02-06",
+    "country": "france"
+  },
+  {
+    "case_id": 24935540,
+    "primary_reaction": "Arthralgia",
+    "serious": "serious",
+    "received": "2025-02-06",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 24939529,
+    "primary_reaction": "Blood glucose decreased",
+    "serious": "serious",
+    "received": "2025-02-06",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 24939539,
+    "primary_reaction": "Acute kidney injury",
+    "serious": "serious",
+    "received": "2025-02-06",
+    "country": "france"
+  },
+  {
+    "case_id": 24940500,
+    "primary_reaction": "Femur fracture",
+    "serious": "serious",
+    "received": "2025-02-07",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 24940531,
+    "primary_reaction": "Delirium",
+    "serious": "serious",
+    "received": "2025-02-07",
+    "country": "canada"
+  },
+  {
+    "case_id": 24940601,
+    "primary_reaction": "Gastrointestinal injury",
+    "serious": "serious",
+    "received": "2025-02-07",
+    "country": "canada"
+  },
+  {
+    "case_id": 24940932,
+    "primary_reaction": "Back pain",
+    "serious": "serious",
+    "received": "2025-02-07",
+    "country": "canada"
+  },
+  {
+    "case_id": 24940938,
+    "primary_reaction": "Dizziness",
+    "serious": "serious",
+    "received": "2025-02-07",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 24944728,
+    "primary_reaction": "Blindness transient",
+    "serious": "serious",
+    "received": "2025-02-08",
+    "country": "canada"
+  },
+  {
+    "case_id": 24946649,
+    "primary_reaction": "Drug ineffective",
+    "serious": "serious",
+    "received": "2025-02-10",
+    "country": "italy"
+  },
+  {
+    "case_id": 24947625,
+    "primary_reaction": "Decreased appetite",
+    "serious": "serious",
+    "received": "2025-02-10",
+    "country": "spain"
+  },
+  {
+    "case_id": 24952766,
+    "primary_reaction": "Alanine aminotransferase increased",
+    "serious": "serious",
+    "received": "2025-02-11",
+    "country": "canada"
+  },
+  {
+    "case_id": 24952834,
+    "primary_reaction": "Foetal growth restriction",
+    "serious": "serious",
+    "received": "2025-02-11",
+    "country": "france"
+  },
+  {
+    "case_id": 24953039,
+    "primary_reaction": "Wheezing",
+    "serious": "serious",
+    "received": "2025-02-11",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 24959215,
+    "primary_reaction": "Alanine aminotransferase increased",
+    "serious": "serious",
+    "received": "2025-02-12",
+    "country": "canada"
+  },
+  {
+    "case_id": 24963584,
+    "primary_reaction": "Subdural haematoma",
+    "serious": "serious",
+    "received": "2025-02-13",
+    "country": "france"
+  },
+  {
+    "case_id": 24963620,
+    "primary_reaction": "Bradycardia",
+    "serious": "serious",
+    "received": "2025-02-13",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 24963798,
+    "primary_reaction": "Condition aggravated",
+    "serious": "serious",
+    "received": "2025-02-13",
+    "country": "poland"
+  },
+  {
+    "case_id": 24964204,
+    "primary_reaction": "Hypocalcaemia",
+    "serious": "serious",
+    "received": "2025-02-13",
+    "country": "france"
+  },
+  {
+    "case_id": 24964501,
+    "primary_reaction": "Bicytopenia",
+    "serious": "serious",
+    "received": "2025-02-13",
+    "country": "france"
+  },
+  {
+    "case_id": 24964514,
+    "primary_reaction": "Angioedema",
+    "serious": "serious",
+    "received": "2025-02-13",
+    "country": "france"
+  },
+  {
+    "case_id": 24964515,
+    "primary_reaction": "Acute kidney injury",
+    "serious": "serious",
+    "received": "2025-02-13",
+    "country": "france"
+  },
+  {
+    "case_id": 24964530,
+    "primary_reaction": "Femoral neck fracture",
+    "serious": "serious",
+    "received": "2025-02-13",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 24964537,
+    "primary_reaction": "Abnormal dreams",
+    "serious": "serious",
+    "received": "2025-02-13",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 24964648,
+    "primary_reaction": "Cough",
+    "serious": "serious",
+    "received": "2025-02-13",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 24965125,
+    "primary_reaction": "Fall",
+    "serious": "serious",
+    "received": "2025-02-13",
+    "country": "france"
+  },
+  {
+    "case_id": 24965157,
+    "primary_reaction": "Acute kidney injury",
+    "serious": "serious",
+    "received": "2025-02-13",
+    "country": "france"
+  },
+  {
+    "case_id": 24968368,
+    "primary_reaction": "Myalgia",
+    "serious": "serious",
+    "received": "2025-02-14",
+    "country": "france"
+  },
+  {
+    "case_id": 24968502,
+    "primary_reaction": "Eosinophilia",
+    "serious": "serious",
+    "received": "2025-02-14",
+    "country": "france"
+  },
+  {
+    "case_id": 24969537,
+    "primary_reaction": "Asthenia",
+    "serious": "serious",
+    "received": "2025-02-14",
+    "country": "poland"
+  },
+  {
+    "case_id": 24969561,
+    "primary_reaction": "Bradycardia",
+    "serious": "serious",
+    "received": "2025-02-14",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 24969964,
+    "primary_reaction": "Febrile neutropenia",
+    "serious": "serious",
+    "received": "2025-02-14",
+    "country": "poland"
+  },
+  {
+    "case_id": 24973030,
+    "primary_reaction": "Fall",
+    "serious": "serious",
+    "received": "2025-02-16",
+    "country": "france"
+  },
+  {
+    "case_id": 24973067,
+    "primary_reaction": "Hypotension",
+    "serious": "serious",
+    "received": "2025-02-16",
+    "country": "france"
+  },
+  {
+    "case_id": 24974307,
+    "primary_reaction": "Cardiac arrest",
+    "serious": "serious",
+    "received": "2025-02-17",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 24979403,
+    "primary_reaction": "C-reactive protein increased",
+    "serious": "serious",
+    "received": "2025-02-18",
+    "country": "germany"
+  },
+  {
+    "case_id": 24983830,
+    "primary_reaction": "Antipsychotic drug level above therapeutic",
+    "serious": "serious",
+    "received": "2025-02-19",
+    "country": "france"
+  },
+  {
+    "case_id": 24984238,
+    "primary_reaction": "Drug level above therapeutic",
+    "serious": "serious",
+    "received": "2025-02-19",
+    "country": "france"
+  },
+  {
+    "case_id": 24984747,
+    "primary_reaction": "Drug level above therapeutic",
+    "serious": "serious",
+    "received": "2025-02-19",
+    "country": "france"
+  },
+  {
+    "case_id": 24988517,
+    "primary_reaction": "Pulmonary embolism",
+    "serious": "serious",
+    "received": "2025-02-20",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 24988692,
+    "primary_reaction": "Liver injury",
+    "serious": "serious",
+    "received": "2025-02-20",
+    "country": "IE"
+  },
+  {
+    "case_id": 24989004,
+    "primary_reaction": "Face oedema",
+    "serious": "serious",
+    "received": "2025-02-20",
+    "country": "france"
+  },
+  {
+    "case_id": 24989105,
+    "primary_reaction": "Abdominal distension",
+    "serious": "serious",
+    "received": "2025-02-20",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 24989291,
+    "primary_reaction": "Eosinophilia",
+    "serious": "serious",
+    "received": "2025-02-20",
+    "country": "france"
+  },
+  {
+    "case_id": 24989348,
+    "primary_reaction": "Cerebrovascular accident",
+    "serious": "serious",
+    "received": "2025-02-20",
+    "country": "italy"
+  },
+  {
+    "case_id": 24989439,
+    "primary_reaction": "Colitis microscopic",
+    "serious": "serious",
+    "received": "2025-02-20",
+    "country": "france"
+  },
+  {
+    "case_id": 24989454,
+    "primary_reaction": "Acute kidney injury",
+    "serious": "serious",
+    "received": "2025-02-20",
+    "country": "france"
+  },
+  {
+    "case_id": 24989546,
+    "primary_reaction": "Hypercalcaemia",
+    "serious": "serious",
+    "received": "2025-02-20",
+    "country": "france"
+  },
+  {
+    "case_id": 24990334,
+    "primary_reaction": "Colitis",
+    "serious": "serious",
+    "received": "2025-02-20",
+    "country": "eu"
+  },
+  {
+    "case_id": 24993273,
+    "primary_reaction": "Labelled drug-drug interaction issue",
+    "serious": "serious",
+    "received": "2025-02-21",
+    "country": "france"
+  },
+  {
+    "case_id": 24997724,
+    "primary_reaction": "Anaemia",
+    "serious": "serious",
+    "received": "2025-02-22",
+    "country": "italy"
+  },
+  {
+    "case_id": 24997826,
+    "primary_reaction": "Abdominal pain upper",
+    "serious": "serious",
+    "received": "2025-02-22",
+    "country": "italy"
+  },
+  {
+    "case_id": 24997999,
+    "primary_reaction": "Hypokalaemia",
+    "serious": "serious",
+    "received": "2025-02-22",
+    "country": "france"
+  },
+  {
+    "case_id": 24998163,
+    "primary_reaction": "Electrocardiogram QT prolonged",
+    "serious": "serious",
+    "received": "2025-02-22",
+    "country": "italy"
+  },
+  {
+    "case_id": 25006602,
+    "primary_reaction": "Aortic dilatation",
+    "serious": "serious",
+    "received": "2025-02-25",
+    "country": "portugal"
+  },
+  {
+    "case_id": 25007035,
+    "primary_reaction": "Aggression",
+    "serious": "serious",
+    "received": "2025-02-25",
+    "country": "italy"
+  },
+  {
+    "case_id": 25007823,
+    "primary_reaction": "Anti factor V antibody",
+    "serious": "serious",
+    "received": "2025-02-25",
+    "country": "france"
+  },
+  {
+    "case_id": 25007836,
+    "primary_reaction": "Acquired haemophilia",
+    "serious": "serious",
+    "received": "2025-02-25",
+    "country": "france"
+  },
+  {
+    "case_id": 25008577,
+    "primary_reaction": "Cerebral haemorrhage",
+    "serious": "serious",
+    "received": "2025-02-25",
+    "country": "italy"
+  },
+  {
+    "case_id": 25008610,
+    "primary_reaction": "Hypertension",
+    "serious": "serious",
+    "received": "2025-02-25",
+    "country": "portugal"
+  },
+  {
+    "case_id": 25008670,
+    "primary_reaction": "Febrile neutropenia",
+    "serious": "serious",
+    "received": "2025-02-25",
+    "country": "spain"
+  },
+  {
+    "case_id": 25008814,
+    "primary_reaction": "Condition aggravated",
+    "serious": "serious",
+    "received": "2025-02-25",
+    "country": "italy"
+  },
+  {
+    "case_id": 25008822,
+    "primary_reaction": "Acute kidney injury",
+    "serious": "serious",
+    "received": "2025-02-25",
+    "country": "france"
+  },
+  {
+    "case_id": 25008902,
+    "primary_reaction": "Blood albumin decreased",
+    "serious": "serious",
+    "received": "2025-02-25",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 25012228,
+    "primary_reaction": "Headache",
+    "serious": "serious",
+    "received": "2025-02-26",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 25012604,
+    "primary_reaction": "Caesarean section",
+    "serious": "serious",
+    "received": "2025-02-26",
+    "country": "france"
+  },
+  {
+    "case_id": 25013092,
+    "primary_reaction": "Blood magnesium decreased",
+    "serious": "serious",
+    "received": "2025-02-26",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 25013240,
+    "primary_reaction": "Cholestasis",
+    "serious": "serious",
+    "received": "2025-02-26",
+    "country": "france"
+  },
+  {
+    "case_id": 25013867,
+    "primary_reaction": "Generalised tonic-clonic seizure",
+    "serious": "serious",
+    "received": "2025-02-26",
+    "country": "germany"
+  },
+  {
+    "case_id": 25013886,
+    "primary_reaction": "Muscular weakness",
+    "serious": "serious",
+    "received": "2025-02-26",
+    "country": "italy"
+  },
+  {
+    "case_id": 25014028,
+    "primary_reaction": "Drug interaction",
+    "serious": "serious",
+    "received": "2025-02-26",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 25015944,
+    "primary_reaction": "Blister",
+    "serious": "serious",
+    "received": "2025-02-27",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 25016073,
+    "primary_reaction": "Hypokalaemia",
+    "serious": "serious",
+    "received": "2025-02-27",
+    "country": "france"
+  },
+  {
+    "case_id": 25017552,
+    "primary_reaction": "Altered state of consciousness",
+    "serious": "serious",
+    "received": "2025-02-27",
+    "country": "france"
+  },
+  {
+    "case_id": 25017714,
+    "primary_reaction": "Abdominal pain upper",
+    "serious": "serious",
+    "received": "2025-02-27",
+    "country": "germany"
+  },
+  {
+    "case_id": 25017911,
+    "primary_reaction": "Treatment failure",
+    "serious": "serious",
+    "received": "2025-02-27",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 25023087,
+    "primary_reaction": "Traumatic intracranial haemorrhage",
+    "serious": "serious",
+    "received": "2025-02-28",
+    "country": "italy"
+  },
+  {
+    "case_id": 25023514,
+    "primary_reaction": "Loss of consciousness",
+    "serious": "serious",
+    "received": "2025-02-28",
+    "country": "italy"
+  },
+  {
+    "case_id": 25023607,
+    "primary_reaction": "Cardiogenic shock",
+    "serious": "serious",
+    "received": "2025-02-28",
+    "country": "france"
+  },
+  {
+    "case_id": 25023658,
+    "primary_reaction": "Troponin increased",
+    "serious": "serious",
+    "received": "2025-02-28",
+    "country": "france"
+  },
+  {
+    "case_id": 25026227,
+    "primary_reaction": "Death",
+    "serious": "serious",
+    "received": "2025-03-01",
+    "country": "germany"
+  },
+  {
+    "case_id": 25028609,
+    "primary_reaction": "Asthenia",
+    "serious": "serious",
+    "received": "2025-03-02",
+    "country": "poland"
+  },
+  {
+    "case_id": 25036112,
+    "primary_reaction": "Drug ineffective",
+    "serious": "serious",
+    "received": "2025-03-04",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 25039361,
+    "primary_reaction": "Anal haemorrhage",
+    "serious": "serious",
+    "received": "2025-03-05",
+    "country": "poland"
+  },
+  {
+    "case_id": 25039953,
+    "primary_reaction": "Rhabdomyolysis",
+    "serious": "serious",
+    "received": "2025-03-05",
+    "country": "france"
+  },
+  {
+    "case_id": 25039963,
+    "primary_reaction": "Pemphigus",
+    "serious": "serious",
+    "received": "2025-03-05",
+    "country": "france"
+  },
+  {
+    "case_id": 25040847,
+    "primary_reaction": "Anticholinergic syndrome",
+    "serious": "serious",
+    "received": "2025-03-05",
+    "country": "france"
+  },
+  {
+    "case_id": 25040902,
+    "primary_reaction": "Asthma",
+    "serious": "serious",
+    "received": "2025-03-05",
+    "country": "spain"
+  },
+  {
+    "case_id": 25041239,
+    "primary_reaction": "Ejaculation delayed",
+    "serious": "serious",
+    "received": "2025-03-05",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 25043816,
+    "primary_reaction": "Acute kidney injury",
+    "serious": "serious",
+    "received": "2025-03-06",
+    "country": "spain"
+  },
+  {
+    "case_id": 25044279,
+    "primary_reaction": "Blood creatinine increased",
+    "serious": "serious",
+    "received": "2025-03-06",
+    "country": "france"
+  },
+  {
+    "case_id": 25044335,
+    "primary_reaction": "Renal failure",
+    "serious": "serious",
+    "received": "2025-03-06",
+    "country": "france"
+  },
+  {
+    "case_id": 25048586,
+    "primary_reaction": "Blood pressure abnormal",
+    "serious": "serious",
+    "received": "2025-03-07",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 25049865,
+    "primary_reaction": "Acute kidney injury",
+    "serious": "serious",
+    "received": "2025-03-07",
+    "country": "france"
+  },
+  {
+    "case_id": 25055048,
+    "primary_reaction": "Decreased appetite",
+    "serious": "serious",
+    "received": "2025-03-08",
+    "country": "italy"
+  },
+  {
+    "case_id": 25055082,
+    "primary_reaction": "Pharyngeal swelling",
+    "serious": "serious",
+    "received": "2025-03-08",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 25055088,
+    "primary_reaction": "Dry eye",
+    "serious": "serious",
+    "received": "2025-03-08",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 25055162,
+    "primary_reaction": "Drug interaction",
+    "serious": "serious",
+    "received": "2025-03-08",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 25055194,
+    "primary_reaction": "C-reactive protein increased",
+    "serious": "serious",
+    "received": "2025-03-08",
+    "country": "IE"
+  },
+  {
+    "case_id": 25055215,
+    "primary_reaction": "Drug interaction",
+    "serious": "serious",
+    "received": "2025-03-08",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 25055227,
+    "primary_reaction": "Miliaria",
+    "serious": "serious",
+    "received": "2025-03-08",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 25062832,
+    "primary_reaction": "Ageusia",
+    "serious": "serious",
+    "received": "2025-03-11",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 25063322,
+    "primary_reaction": "Drug interaction",
+    "serious": "serious",
+    "received": "2025-03-11",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 25063910,
+    "primary_reaction": "Acute kidney injury",
+    "serious": "serious",
+    "received": "2025-03-11",
+    "country": "eu"
+  },
+  {
+    "case_id": 25063935,
+    "primary_reaction": "Dyspnoea",
+    "serious": "serious",
+    "received": "2025-03-11",
+    "country": "germany"
+  },
+  {
+    "case_id": 25066459,
+    "primary_reaction": "Immune-mediated lung disease",
+    "serious": "serious",
+    "received": "2025-03-12",
+    "country": "germany"
+  },
+  {
+    "case_id": 25066645,
+    "primary_reaction": "Duodenal ulcer haemorrhage",
+    "serious": "serious",
+    "received": "2025-03-12",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 25067040,
+    "primary_reaction": "Hyponatraemia",
+    "serious": "serious",
+    "received": "2025-03-12",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 25067414,
+    "primary_reaction": "Bladder disorder",
+    "serious": "serious",
+    "received": "2025-03-12",
+    "country": "germany"
+  },
+  {
+    "case_id": 25067529,
+    "primary_reaction": "Cardiac failure acute",
+    "serious": "serious",
+    "received": "2025-03-12",
+    "country": "germany"
+  },
+  {
+    "case_id": 25067889,
+    "primary_reaction": "Hyponatraemia",
+    "serious": "serious",
+    "received": "2025-03-12",
+    "country": "poland"
+  },
+  {
+    "case_id": 25077217,
+    "primary_reaction": "Loss of consciousness",
+    "serious": "serious",
+    "received": "2025-03-14",
+    "country": "italy"
+  },
+  {
+    "case_id": 25078744,
+    "primary_reaction": "Acute kidney injury",
+    "serious": "serious",
+    "received": "2025-03-14",
+    "country": "france"
+  },
+  {
+    "case_id": 25080666,
+    "primary_reaction": "Hemiparesis",
+    "serious": "serious",
+    "received": "2025-03-15",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 25080914,
+    "primary_reaction": "Atrioventricular block complete",
+    "serious": "serious",
+    "received": "2025-03-15",
+    "country": "france"
+  },
+  {
+    "case_id": 25080935,
+    "primary_reaction": "Fall",
+    "serious": "serious",
+    "received": "2025-03-15",
+    "country": "france"
+  },
+  {
+    "case_id": 25081317,
+    "primary_reaction": "Acute pulmonary oedema",
+    "serious": "serious",
+    "received": "2025-03-16",
+    "country": "spain"
+  },
+  {
+    "case_id": 25087457,
+    "primary_reaction": "Bradycardia",
+    "serious": "serious",
+    "received": "2025-03-18",
+    "country": "portugal"
+  },
+  {
+    "case_id": 25088417,
+    "primary_reaction": "Drug level increased",
+    "serious": "serious",
+    "received": "2025-03-18",
+    "country": "france"
+  },
+  {
+    "case_id": 25088953,
+    "primary_reaction": "Leukopenia",
+    "serious": "serious",
+    "received": "2025-03-18",
+    "country": "france"
+  },
+  {
+    "case_id": 25093452,
+    "primary_reaction": "Overdose",
+    "serious": "serious",
+    "received": "2025-03-19",
+    "country": "france"
+  },
+  {
+    "case_id": 25093622,
+    "primary_reaction": "Erectile dysfunction",
+    "serious": "serious",
+    "received": "2025-03-19",
+    "country": "france"
+  },
+  {
+    "case_id": 25097898,
+    "primary_reaction": "Cardiac disorder",
+    "serious": "serious",
+    "received": "2025-03-20",
+    "country": "france"
+  },
+  {
+    "case_id": 25098189,
+    "primary_reaction": "Acute kidney injury",
+    "serious": "serious",
+    "received": "2025-03-20",
+    "country": "italy"
+  },
+  {
+    "case_id": 25099895,
+    "primary_reaction": "Foetal growth restriction",
+    "serious": "serious",
+    "received": "2025-03-20",
+    "country": "france"
+  },
+  {
+    "case_id": 25100240,
+    "primary_reaction": "Foetal growth restriction",
+    "serious": "serious",
+    "received": "2025-03-20",
+    "country": "france"
+  },
+  {
+    "case_id": 25103643,
+    "primary_reaction": "Electrocardiogram QT prolonged",
+    "serious": "serious",
+    "received": "2025-03-21",
+    "country": "germany"
+  },
+  {
+    "case_id": 25103650,
+    "primary_reaction": "Aggression",
+    "serious": "serious",
+    "received": "2025-03-21",
+    "country": "germany"
+  },
+  {
+    "case_id": 25103779,
+    "primary_reaction": "Bronchial obstruction",
+    "serious": "serious",
+    "received": "2025-03-21",
+    "country": "france"
+  },
+  {
+    "case_id": 25104878,
+    "primary_reaction": "Pruritus",
+    "serious": "serious",
+    "received": "2025-03-21",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 25108310,
+    "primary_reaction": "Extremity necrosis",
+    "serious": "serious",
+    "received": "2025-03-22",
+    "country": "france"
+  },
+  {
+    "case_id": 25108470,
+    "primary_reaction": "Acute kidney injury",
+    "serious": "serious",
+    "received": "2025-03-22",
+    "country": "france"
+  },
+  {
+    "case_id": 25108665,
+    "primary_reaction": "Bundle branch block right",
+    "serious": "serious",
+    "received": "2025-03-22",
+    "country": "germany"
+  },
+  {
+    "case_id": 25117025,
+    "primary_reaction": "Ototoxicity",
+    "serious": "serious",
+    "received": "2025-03-25",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 25117268,
+    "primary_reaction": "Pulmonary alveolar haemorrhage",
+    "serious": "serious",
+    "received": "2025-03-25",
+    "country": "france"
+  },
+  {
+    "case_id": 25117300,
+    "primary_reaction": "Acute kidney injury",
+    "serious": "serious",
+    "received": "2025-03-25",
+    "country": "italy"
+  },
+  {
+    "case_id": 25121537,
+    "primary_reaction": "Sinus node dysfunction",
+    "serious": "serious",
+    "received": "2025-03-26",
+    "country": "france"
+  },
+  {
+    "case_id": 25122724,
+    "primary_reaction": "Cough",
+    "serious": "serious",
+    "received": "2025-03-26",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 25123019,
+    "primary_reaction": "Foetal growth restriction",
+    "serious": "serious",
+    "received": "2025-03-26",
+    "country": "france"
+  },
+  {
+    "case_id": 25123074,
+    "primary_reaction": "Abdominal pain upper",
+    "serious": "serious",
+    "received": "2025-03-26",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 25123104,
+    "primary_reaction": "Pemphigoid",
+    "serious": "serious",
+    "received": "2025-03-26",
+    "country": "france"
+  },
+  {
+    "case_id": 25123726,
+    "primary_reaction": "Acute kidney injury",
+    "serious": "serious",
+    "received": "2025-03-26",
+    "country": "portugal"
+  },
+  {
+    "case_id": 25128211,
+    "primary_reaction": "Melaena",
+    "serious": "serious",
+    "received": "2025-03-27",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 25128264,
+    "primary_reaction": "Treatment failure",
+    "serious": "serious",
+    "received": "2025-03-27",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 25132371,
+    "primary_reaction": "Acute kidney injury",
+    "serious": "serious",
+    "received": "2025-03-28",
+    "country": "germany"
+  },
+  {
+    "case_id": 25132695,
+    "primary_reaction": "Anaemia",
+    "serious": "serious",
+    "received": "2025-03-28",
+    "country": "france"
+  },
+  {
+    "case_id": 25133337,
+    "primary_reaction": "Cardiac failure acute",
+    "serious": "serious",
+    "received": "2025-03-28",
+    "country": "france"
+  },
+  {
+    "case_id": 25134409,
+    "primary_reaction": "Dysarthria",
+    "serious": "serious",
+    "received": "2025-03-28",
+    "country": "italy"
+  },
+  {
+    "case_id": 25134451,
+    "primary_reaction": "Pemphigoid",
+    "serious": "serious",
+    "received": "2025-03-28",
+    "country": "france"
+  },
+  {
+    "case_id": 25134452,
+    "primary_reaction": "Infusion related reaction",
+    "serious": "serious",
+    "received": "2025-03-28",
+    "country": "italy"
+  },
+  {
+    "case_id": 25134771,
+    "primary_reaction": "Muscle spasms",
+    "serious": "serious",
+    "received": "2025-03-28",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 25134870,
+    "primary_reaction": "Decreased appetite",
+    "serious": "serious",
+    "received": "2025-03-28",
+    "country": "france"
+  },
+  {
+    "case_id": 25137541,
+    "primary_reaction": "Cardiogenic shock",
+    "serious": "serious",
+    "received": "2025-03-29",
+    "country": "france"
+  },
+  {
+    "case_id": 25137551,
+    "primary_reaction": "Autoimmune haemolytic anaemia",
+    "serious": "serious",
+    "received": "2025-03-29",
+    "country": "france"
+  },
+  {
+    "case_id": 25137573,
+    "primary_reaction": "Immune thrombocytopenia",
+    "serious": "serious",
+    "received": "2025-03-29",
+    "country": "france"
+  },
+  {
+    "case_id": 25137580,
+    "primary_reaction": "Confusional state",
+    "serious": "serious",
+    "received": "2025-03-29",
+    "country": "france"
+  },
+  {
+    "case_id": 25137726,
+    "primary_reaction": "Nephrotic syndrome",
+    "serious": "serious",
+    "received": "2025-03-29",
+    "country": "italy"
+  },
+  {
+    "case_id": 25137754,
+    "primary_reaction": "Endocarditis staphylococcal",
+    "serious": "serious",
+    "received": "2025-03-29",
+    "country": "france"
+  },
+  {
+    "case_id": 25137777,
+    "primary_reaction": "Clostridium difficile colitis",
+    "serious": "serious",
+    "received": "2025-03-29",
+    "country": "italy"
+  },
+  {
+    "case_id": 25137866,
+    "primary_reaction": "Drug reaction with eosinophilia and systemic symptoms",
+    "serious": "serious",
+    "received": "2025-03-29",
+    "country": "italy"
+  },
+  {
+    "case_id": 25139255,
+    "primary_reaction": "Confusional state",
+    "serious": "serious",
+    "received": "2025-03-31",
+    "country": "france"
+  },
+  {
+    "case_id": 25139308,
+    "primary_reaction": "Joint swelling",
+    "serious": "serious",
+    "received": "2025-03-31",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 25139563,
+    "primary_reaction": "Subdural haematoma",
+    "serious": "serious",
+    "received": "2025-03-31",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 25143695,
+    "primary_reaction": "Lactic acidosis",
+    "serious": "serious",
+    "received": "2025-04-01",
+    "country": "italy"
+  },
+  {
+    "case_id": 25143922,
+    "primary_reaction": "Cardiac amyloidosis",
+    "serious": "serious",
+    "received": "2025-04-01",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 25143930,
+    "primary_reaction": "Hepatitis",
+    "serious": "serious",
+    "received": "2025-04-01",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 25144761,
+    "primary_reaction": "Acute kidney injury",
+    "serious": "serious",
+    "received": "2025-04-01",
+    "country": "france"
+  },
+  {
+    "case_id": 25144939,
+    "primary_reaction": "Pyrexia",
+    "serious": "serious",
+    "received": "2025-04-01",
+    "country": "belgium"
+  },
+  {
+    "case_id": 25148867,
+    "primary_reaction": "Dysphagia",
+    "serious": "serious",
+    "received": "2025-04-02",
+    "country": "germany"
+  },
+  {
+    "case_id": 25149267,
+    "primary_reaction": "Hyperkalaemia",
+    "serious": "serious",
+    "received": "2025-04-02",
+    "country": "italy"
+  },
+  {
+    "case_id": 25149308,
+    "primary_reaction": "Drug interaction",
+    "serious": "serious",
+    "received": "2025-04-02",
+    "country": "france"
+  },
+  {
+    "case_id": 25153169,
+    "primary_reaction": "Foetal growth restriction",
+    "serious": "serious",
+    "received": "2025-04-03",
+    "country": "france"
+  },
+  {
+    "case_id": 25154394,
+    "primary_reaction": "Haemorrhage intracranial",
+    "serious": "serious",
+    "received": "2025-04-03",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 25159299,
+    "primary_reaction": "Dizziness",
+    "serious": "serious",
+    "received": "2025-04-04",
+    "country": "germany"
+  },
+  {
+    "case_id": 25163535,
+    "primary_reaction": "Gastrointestinal haemorrhage",
+    "serious": "serious",
+    "received": "2025-04-05",
+    "country": "poland"
+  },
+  {
+    "case_id": 25163868,
+    "primary_reaction": "Blood thyroid stimulating hormone abnormal",
+    "serious": "serious",
+    "received": "2025-04-05",
+    "country": "germany"
+  },
+  {
+    "case_id": 25164028,
+    "primary_reaction": "Fournier^s gangrene",
+    "serious": "serious",
+    "received": "2025-04-05",
+    "country": "france"
+  },
+  {
+    "case_id": 25164055,
+    "primary_reaction": "Pancreatitis acute",
+    "serious": "serious",
+    "received": "2025-04-05",
+    "country": "france"
+  },
+  {
+    "case_id": 25165561,
+    "primary_reaction": "Agranulocytosis",
+    "serious": "serious",
+    "received": "2025-04-07",
+    "country": "france"
+  },
+  {
+    "case_id": 25166634,
+    "primary_reaction": "Hypokalaemia",
+    "serious": "serious",
+    "received": "2025-04-07",
+    "country": "france"
+  },
+  {
+    "case_id": 25166741,
+    "primary_reaction": "Gynaecomastia",
+    "serious": "serious",
+    "received": "2025-04-07",
+    "country": "france"
+  },
+  {
+    "case_id": 25166932,
+    "primary_reaction": "Migraine",
+    "serious": "serious",
+    "received": "2025-04-07",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 25170438,
+    "primary_reaction": "Accidental exposure to product",
+    "serious": "serious",
+    "received": "2025-04-08",
+    "country": "FI"
+  },
+  {
+    "case_id": 25170910,
+    "primary_reaction": "Hypotension",
+    "serious": "serious",
+    "received": "2025-04-08",
+    "country": "france"
+  },
+  {
+    "case_id": 25171388,
+    "primary_reaction": "Low birth weight baby",
+    "serious": "serious",
+    "received": "2025-04-08",
+    "country": "france"
+  },
+  {
+    "case_id": 25171693,
+    "primary_reaction": "Acute kidney injury",
+    "serious": "serious",
+    "received": "2025-04-08",
+    "country": "france"
+  },
+  {
+    "case_id": 25172780,
+    "primary_reaction": "Rash morbilliform",
+    "serious": "serious",
+    "received": "2025-04-08",
+    "country": "france"
+  },
+  {
+    "case_id": 25176112,
+    "primary_reaction": "Lip oedema",
+    "serious": "serious",
+    "received": "2025-04-09",
+    "country": "france"
+  },
+  {
+    "case_id": 25176655,
+    "primary_reaction": "Atrial fibrillation",
+    "serious": "serious",
+    "received": "2025-04-09",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 25177139,
+    "primary_reaction": "Acute kidney injury",
+    "serious": "serious",
+    "received": "2025-04-09",
+    "country": "france"
+  },
+  {
+    "case_id": 25181463,
+    "primary_reaction": "Chest pain",
+    "serious": "serious",
+    "received": "2025-04-10",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 25181557,
+    "primary_reaction": "Acute kidney injury",
+    "serious": "serious",
+    "received": "2025-04-10",
+    "country": "france"
+  },
+  {
+    "case_id": 25181724,
+    "primary_reaction": "Abdominal pain",
+    "serious": "serious",
+    "received": "2025-04-10",
+    "country": "germany"
+  },
+  {
+    "case_id": 25182125,
+    "primary_reaction": "Syncope",
+    "serious": "serious",
+    "received": "2025-04-10",
+    "country": "italy"
+  },
+  {
+    "case_id": 25187835,
+    "primary_reaction": "Cerebral infarction",
+    "serious": "serious",
+    "received": "2025-04-11",
+    "country": "germany"
+  },
+  {
+    "case_id": 25191358,
+    "primary_reaction": "Tubulointerstitial nephritis",
+    "serious": "serious",
+    "received": "2025-04-11",
+    "country": "france"
+  },
+  {
+    "case_id": 25191362,
+    "primary_reaction": "Chronic kidney disease",
+    "serious": "serious",
+    "received": "2025-04-11",
+    "country": "spain"
+  },
+  {
+    "case_id": 25191366,
+    "primary_reaction": "Haematuria",
+    "serious": "serious",
+    "received": "2025-04-11",
+    "country": "france"
+  },
+  {
+    "case_id": 25191370,
+    "primary_reaction": "Amaurosis",
+    "serious": "serious",
+    "received": "2025-04-11",
+    "country": "france"
+  },
+  {
+    "case_id": 25191382,
+    "primary_reaction": "Acute kidney injury",
+    "serious": "serious",
+    "received": "2025-04-11",
+    "country": "france"
+  },
+  {
+    "case_id": 25197782,
+    "primary_reaction": "Aura",
+    "serious": "serious",
+    "received": "2025-04-15",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 25198763,
+    "primary_reaction": "Drug interaction",
+    "serious": "serious",
+    "received": "2025-04-15",
+    "country": "france"
+  },
+  {
+    "case_id": 25202021,
+    "primary_reaction": "Bone marrow failure",
+    "serious": "serious",
+    "received": "2025-04-16",
+    "country": "france"
+  },
+  {
+    "case_id": 25202610,
+    "primary_reaction": "Erythema",
+    "serious": "serious",
+    "received": "2025-04-16",
+    "country": "france"
+  },
+  {
+    "case_id": 25206298,
+    "primary_reaction": "Therapeutic response changed",
+    "serious": "serious",
+    "received": "2025-04-17",
+    "country": "germany"
+  },
+  {
+    "case_id": 25206340,
+    "primary_reaction": "Acute kidney injury",
+    "serious": "serious",
+    "received": "2025-04-17",
+    "country": "france"
+  },
+  {
+    "case_id": 25206481,
+    "primary_reaction": "Linear IgA disease",
+    "serious": "serious",
+    "received": "2025-04-17",
+    "country": "france"
+  },
+  {
+    "case_id": 25206508,
+    "primary_reaction": "Death",
+    "serious": "serious",
+    "received": "2025-04-17",
+    "country": "eu"
+  },
+  {
+    "case_id": 25211549,
+    "primary_reaction": "Liver injury",
+    "serious": "serious",
+    "received": "2025-04-18",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 25213392,
+    "primary_reaction": "Dyspnoea",
+    "serious": "serious",
+    "received": "2025-04-18",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 25216918,
+    "primary_reaction": "Skin erosion",
+    "serious": "serious",
+    "received": "2025-04-19",
+    "country": "france"
+  },
+  {
+    "case_id": 25217031,
+    "primary_reaction": "COVID-19",
+    "serious": "serious",
+    "received": "2025-04-19",
+    "country": "eu"
+  },
+  {
+    "case_id": 25217359,
+    "primary_reaction": "Interstitial lung disease",
+    "serious": "serious",
+    "received": "2025-04-20",
+    "country": "france"
+  },
+  {
+    "case_id": 25218216,
+    "primary_reaction": "Dry mouth",
+    "serious": "serious",
+    "received": "2025-04-21",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 25223687,
+    "primary_reaction": "Drug effective for unapproved indication",
+    "serious": "serious",
+    "received": "2025-04-22",
+    "country": "italy"
+  },
+  {
+    "case_id": 25224052,
+    "primary_reaction": "Heart rate increased",
+    "serious": "serious",
+    "received": "2025-04-22",
+    "country": "italy"
+  },
+  {
+    "case_id": 25229228,
+    "primary_reaction": "Back pain",
+    "serious": "serious",
+    "received": "2025-04-23",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 25229565,
+    "primary_reaction": "Hypoglycaemia neonatal",
+    "serious": "serious",
+    "received": "2025-04-23",
+    "country": "france"
+  },
+  {
+    "case_id": 25229672,
+    "primary_reaction": "Bradycardia",
+    "serious": "serious",
+    "received": "2025-04-23",
+    "country": "germany"
+  },
+  {
+    "case_id": 25229871,
+    "primary_reaction": "Renal tubular disorder",
+    "serious": "serious",
+    "received": "2025-04-23",
+    "country": "france"
+  },
+  {
+    "case_id": 25233240,
+    "primary_reaction": "Thrombocytopenia",
+    "serious": "serious",
+    "received": "2025-04-24",
+    "country": "france"
+  },
+  {
+    "case_id": 25234657,
+    "primary_reaction": "Abdominal distension",
+    "serious": "serious",
+    "received": "2025-04-24",
+    "country": "france"
+  },
+  {
+    "case_id": 25238700,
+    "primary_reaction": "Hypothyroidism",
+    "serious": "serious",
+    "received": "2025-04-25",
+    "country": "germany"
+  },
+  {
+    "case_id": 25239144,
+    "primary_reaction": "Alanine aminotransferase increased",
+    "serious": "serious",
+    "received": "2025-04-25",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 25239246,
+    "primary_reaction": "Cerebral haemorrhage",
+    "serious": "serious",
+    "received": "2025-04-25",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 25239411,
+    "primary_reaction": "Abdominal pain",
+    "serious": "serious",
+    "received": "2025-04-25",
+    "country": "germany"
+  },
+  {
+    "case_id": 25241950,
+    "primary_reaction": "Hypnopompic hallucination",
+    "serious": "serious",
+    "received": "2025-04-26",
+    "country": "IE"
+  },
+  {
+    "case_id": 25242442,
+    "primary_reaction": "Acute kidney injury",
+    "serious": "serious",
+    "received": "2025-04-27",
+    "country": "spain"
+  },
+  {
+    "case_id": 25242443,
+    "primary_reaction": "Therapy partial responder",
+    "serious": "serious",
+    "received": "2025-04-27",
+    "country": "spain"
+  },
+  {
+    "case_id": 25243162,
+    "primary_reaction": "Syncope",
+    "serious": "serious",
+    "received": "2025-04-28",
+    "country": "italy"
+  },
+  {
+    "case_id": 25243204,
+    "primary_reaction": "Arthritis reactive",
+    "serious": "serious",
+    "received": "2025-04-28",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 25243486,
+    "primary_reaction": "Asthenia",
+    "serious": "serious",
+    "received": "2025-04-28",
+    "country": "poland"
+  },
+  {
+    "case_id": 25243980,
+    "primary_reaction": "Disturbance in attention",
+    "serious": "serious",
+    "received": "2025-04-28",
+    "country": "france"
+  },
+  {
+    "case_id": 25244377,
+    "primary_reaction": "Hypotonia",
+    "serious": "serious",
+    "received": "2025-04-28",
+    "country": "poland"
+  },
+  {
+    "case_id": 25248790,
+    "primary_reaction": "Abdominal distension",
+    "serious": "serious",
+    "received": "2025-04-29",
+    "country": "spain"
+  },
+  {
+    "case_id": 25249931,
+    "primary_reaction": "Adverse drug reaction",
+    "serious": "serious",
+    "received": "2025-04-29",
+    "country": "germany"
+  },
+  {
+    "case_id": 25250858,
+    "primary_reaction": "Drug ineffective",
+    "serious": "serious",
+    "received": "2025-04-29",
+    "country": "france"
+  },
+  {
+    "case_id": 25250922,
+    "primary_reaction": "Alcoholism",
+    "serious": "serious",
+    "received": "2025-04-29",
+    "country": "germany"
+  },
+  {
+    "case_id": 25251152,
+    "primary_reaction": "Chest discomfort",
+    "serious": "serious",
+    "received": "2025-04-29",
+    "country": "italy"
+  },
+  {
+    "case_id": 25254595,
+    "primary_reaction": "Suicide attempt",
+    "serious": "serious",
+    "received": "2025-04-30",
+    "country": "poland"
+  },
+  {
+    "case_id": 25256153,
+    "primary_reaction": "Electrocardiogram QRS complex shortened",
+    "serious": "serious",
+    "received": "2025-04-30",
+    "country": "HR"
+  },
+  {
+    "case_id": 25258556,
+    "primary_reaction": "Angioedema",
+    "serious": "serious",
+    "received": "2025-05-01",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 25258834,
+    "primary_reaction": "Anaemia",
+    "serious": "serious",
+    "received": "2025-05-01",
+    "country": "eu"
+  },
+  {
+    "case_id": 25258902,
+    "primary_reaction": "Diarrhoea",
+    "serious": "serious",
+    "received": "2025-05-01",
+    "country": "france"
+  },
+  {
+    "case_id": 25259138,
+    "primary_reaction": "Confusional state",
+    "serious": "serious",
+    "received": "2025-05-01",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 25259190,
+    "primary_reaction": "Bradycardia",
+    "serious": "serious",
+    "received": "2025-05-01",
+    "country": "france"
+  },
+  {
+    "case_id": 25262968,
+    "primary_reaction": "Erectile dysfunction",
+    "serious": "serious",
+    "received": "2025-05-02",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 25263047,
+    "primary_reaction": "Dyspnoea",
+    "serious": "serious",
+    "received": "2025-05-02",
+    "country": "italy"
+  },
+  {
+    "case_id": 25263173,
+    "primary_reaction": "Constipation",
+    "serious": "serious",
+    "received": "2025-05-02",
+    "country": "germany"
+  },
+  {
+    "case_id": 25265598,
+    "primary_reaction": "Sudden death",
+    "serious": "serious",
+    "received": "2025-05-03",
+    "country": "germany"
+  },
+  {
+    "case_id": 25265690,
+    "primary_reaction": "Pruritus",
+    "serious": "serious",
+    "received": "2025-05-03",
+    "country": "portugal"
+  },
+  {
+    "case_id": 25265786,
+    "primary_reaction": "Fatigue",
+    "serious": "serious",
+    "received": "2025-05-03",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 25265801,
+    "primary_reaction": "COVID-19",
+    "serious": "serious",
+    "received": "2025-05-03",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 25271690,
+    "primary_reaction": "Myositis",
+    "serious": "serious",
+    "received": "2025-05-06",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 25272045,
+    "primary_reaction": "Asthenia",
+    "serious": "serious",
+    "received": "2025-05-06",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 25277387,
+    "primary_reaction": "Gastrooesophageal reflux disease",
+    "serious": "serious",
+    "received": "2025-05-07",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 25278828,
+    "primary_reaction": "Acute myeloid leukaemia",
+    "serious": "serious",
+    "received": "2025-05-07",
+    "country": "italy"
+  },
+  {
+    "case_id": 25282363,
+    "primary_reaction": "Hepatic cytolysis",
+    "serious": "serious",
+    "received": "2025-05-08",
+    "country": "france"
+  },
+  {
+    "case_id": 25282743,
+    "primary_reaction": "Acute kidney injury",
+    "serious": "serious",
+    "received": "2025-05-08",
+    "country": "france"
+  },
+  {
+    "case_id": 25282819,
+    "primary_reaction": "Haemorrhage intracranial",
+    "serious": "serious",
+    "received": "2025-05-08",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 25282914,
+    "primary_reaction": "Colitis",
+    "serious": "serious",
+    "received": "2025-05-08",
+    "country": "france"
+  },
+  {
+    "case_id": 25282958,
+    "primary_reaction": "Abdominal pain",
+    "serious": "serious",
+    "received": "2025-05-08",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 25286328,
+    "primary_reaction": "Loss of consciousness",
+    "serious": "serious",
+    "received": "2025-05-09",
+    "country": "italy"
+  },
+  {
+    "case_id": 25286488,
+    "primary_reaction": "Acute kidney injury",
+    "serious": "serious",
+    "received": "2025-05-09",
+    "country": "france"
+  },
+  {
+    "case_id": 25286888,
+    "primary_reaction": "Confusional state",
+    "serious": "serious",
+    "received": "2025-05-09",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 25286895,
+    "primary_reaction": "Herpes zoster",
+    "serious": "serious",
+    "received": "2025-05-09",
+    "country": "france"
+  },
+  {
+    "case_id": 25287192,
+    "primary_reaction": "Heart rate irregular",
+    "serious": "serious",
+    "received": "2025-05-09",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 25287381,
+    "primary_reaction": "Liver function test abnormal",
+    "serious": "serious",
+    "received": "2025-05-09",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 25287571,
+    "primary_reaction": "Hyponatraemia",
+    "serious": "serious",
+    "received": "2025-05-09",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 25287807,
+    "primary_reaction": "Electrocardiogram QT prolonged",
+    "serious": "serious",
+    "received": "2025-05-09",
+    "country": "france"
+  },
+  {
+    "case_id": 25298788,
+    "primary_reaction": "Acute kidney injury",
+    "serious": "serious",
+    "received": "2025-05-12",
+    "country": "eu"
+  },
+  {
+    "case_id": 25299031,
+    "primary_reaction": "Erectile dysfunction",
+    "serious": "serious",
+    "received": "2025-05-12",
+    "country": "spain"
+  },
+  {
+    "case_id": 25299145,
+    "primary_reaction": "Acute kidney injury",
+    "serious": "serious",
+    "received": "2025-05-12",
+    "country": "france"
+  },
+  {
+    "case_id": 25307220,
+    "primary_reaction": "Angina pectoris",
+    "serious": "serious",
+    "received": "2025-05-13",
+    "country": "france"
+  },
+  {
+    "case_id": 25310411,
+    "primary_reaction": "Anaemia",
+    "serious": "serious",
+    "received": "2025-05-14",
+    "country": "poland"
+  },
+  {
+    "case_id": 25310526,
+    "primary_reaction": "Depression",
+    "serious": "serious",
+    "received": "2025-05-14",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 25317988,
+    "primary_reaction": "Drug ineffective",
+    "serious": "serious",
+    "received": "2025-05-15",
+    "country": "italy"
+  },
+  {
+    "case_id": 25318310,
+    "primary_reaction": "Acidosis",
+    "serious": "serious",
+    "received": "2025-05-15",
+    "country": "italy"
+  },
+  {
+    "case_id": 25318420,
+    "primary_reaction": "Acute coronary syndrome",
+    "serious": "serious",
+    "received": "2025-05-15",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 25318424,
+    "primary_reaction": "Diplopia",
+    "serious": "serious",
+    "received": "2025-05-15",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 25318484,
+    "primary_reaction": "Acute kidney injury",
+    "serious": "serious",
+    "received": "2025-05-15",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 25318568,
+    "primary_reaction": "Low birth weight baby",
+    "serious": "serious",
+    "received": "2025-05-15",
+    "country": "france"
+  },
+  {
+    "case_id": 25321874,
+    "primary_reaction": "IVth nerve paralysis",
+    "serious": "serious",
+    "received": "2025-05-16",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 25323837,
+    "primary_reaction": "Pancreatitis",
+    "serious": "serious",
+    "received": "2025-05-16",
+    "country": "germany"
+  },
+  {
+    "case_id": 25327402,
+    "primary_reaction": "Blood pressure decreased",
+    "serious": "serious",
+    "received": "2025-05-17",
+    "country": "eu"
+  },
+  {
+    "case_id": 25327503,
+    "primary_reaction": "Agranulocytosis",
+    "serious": "serious",
+    "received": "2025-05-17",
+    "country": "france"
+  },
+  {
+    "case_id": 25327507,
+    "primary_reaction": "Angina pectoris",
+    "serious": "serious",
+    "received": "2025-05-17",
+    "country": "france"
+  },
+  {
+    "case_id": 25333893,
+    "primary_reaction": "Dysuria",
+    "serious": "serious",
+    "received": "2025-05-20",
+    "country": "france"
+  },
+  {
+    "case_id": 25333958,
+    "primary_reaction": "Motor dysfunction",
+    "serious": "serious",
+    "received": "2025-05-20",
+    "country": "italy"
+  },
+  {
+    "case_id": 25335387,
+    "primary_reaction": "Angioedema",
+    "serious": "serious",
+    "received": "2025-05-20",
+    "country": "france"
+  },
+  {
+    "case_id": 25336030,
+    "primary_reaction": "Acute generalised exanthematous pustulosis",
+    "serious": "serious",
+    "received": "2025-05-20",
+    "country": "france"
+  },
+  {
+    "case_id": 25336046,
+    "primary_reaction": "Oesophageal candidiasis",
+    "serious": "serious",
+    "received": "2025-05-20",
+    "country": "france"
+  },
+  {
+    "case_id": 25339473,
+    "primary_reaction": "Peripheral swelling",
+    "serious": "serious",
+    "received": "2025-05-21",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 25339477,
+    "primary_reaction": "Calculus urinary",
+    "serious": "serious",
+    "received": "2025-05-21",
+    "country": "france"
+  },
+  {
+    "case_id": 25340570,
+    "primary_reaction": "Tachycardia",
+    "serious": "serious",
+    "received": "2025-05-21",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 25340982,
+    "primary_reaction": "Renal impairment",
+    "serious": "serious",
+    "received": "2025-05-21",
+    "country": "portugal"
+  },
+  {
+    "case_id": 25341255,
+    "primary_reaction": "Arrhythmia",
+    "serious": "serious",
+    "received": "2025-05-21",
+    "country": "eu"
+  },
+  {
+    "case_id": 25345749,
+    "primary_reaction": "Loss of consciousness",
+    "serious": "serious",
+    "received": "2025-05-22",
+    "country": "italy"
+  },
+  {
+    "case_id": 25346246,
+    "primary_reaction": "Hypokalaemia",
+    "serious": "serious",
+    "received": "2025-05-22",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 25350246,
+    "primary_reaction": "Anaphylactic reaction",
+    "serious": "serious",
+    "received": "2025-05-23",
+    "country": "france"
+  },
+  {
+    "case_id": 25351249,
+    "primary_reaction": "Accidental overdose",
+    "serious": "serious",
+    "received": "2025-05-23",
+    "country": "france"
+  },
+  {
+    "case_id": 25351254,
+    "primary_reaction": "Haemorrhagic stroke",
+    "serious": "serious",
+    "received": "2025-05-23",
+    "country": "france"
+  },
+  {
+    "case_id": 25351450,
+    "primary_reaction": "Eyelid injury",
+    "serious": "serious",
+    "received": "2025-05-23",
+    "country": "france"
+  },
+  {
+    "case_id": 25352070,
+    "primary_reaction": "Drug interaction",
+    "serious": "serious",
+    "received": "2025-05-23",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 25355021,
+    "primary_reaction": "Poisoning",
+    "serious": "serious",
+    "received": "2025-05-24",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 25355679,
+    "primary_reaction": "Abdominal pain",
+    "serious": "serious",
+    "received": "2025-05-25",
+    "country": "spain"
+  },
+  {
+    "case_id": 25355693,
+    "primary_reaction": "Electrocardiogram QRS complex shortened",
+    "serious": "serious",
+    "received": "2025-05-25",
+    "country": "HR"
+  },
+  {
+    "case_id": 25356717,
+    "primary_reaction": "Motor dysfunction",
+    "serious": "serious",
+    "received": "2025-05-26",
+    "country": "italy"
+  },
+  {
+    "case_id": 25357821,
+    "primary_reaction": "Central nervous system haemorrhage",
+    "serious": "serious",
+    "received": "2025-05-26",
+    "country": "poland"
+  },
+  {
+    "case_id": 25358018,
+    "primary_reaction": "Polyarthritis",
+    "serious": "serious",
+    "received": "2025-05-26",
+    "country": "france"
+  },
+  {
+    "case_id": 25358067,
+    "primary_reaction": "Atrioventricular block",
+    "serious": "serious",
+    "received": "2025-05-26",
+    "country": "france"
+  },
+  {
+    "case_id": 25358250,
+    "primary_reaction": "Off label use",
+    "serious": "serious",
+    "received": "2025-05-26",
+    "country": "UA"
+  },
+  {
+    "case_id": 25362159,
+    "primary_reaction": "Acute kidney injury",
+    "serious": "serious",
+    "received": "2025-05-27",
+    "country": "france"
+  },
+  {
+    "case_id": 25366264,
+    "primary_reaction": "Cyanopsia",
+    "serious": "serious",
+    "received": "2025-05-28",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 25367757,
+    "primary_reaction": "Atrial fibrillation",
+    "serious": "serious",
+    "received": "2025-05-28",
+    "country": "poland"
+  },
+  {
+    "case_id": 25372181,
+    "primary_reaction": "Acute kidney injury",
+    "serious": "serious",
+    "received": "2025-05-29",
+    "country": "belgium"
+  },
+  {
+    "case_id": 25376854,
+    "primary_reaction": "Neuroleptic malignant syndrome",
+    "serious": "serious",
+    "received": "2025-05-30",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 25378495,
+    "primary_reaction": "Hepatitis acute",
+    "serious": "serious",
+    "received": "2025-05-30",
+    "country": "france"
+  },
+  {
+    "case_id": 25381810,
+    "primary_reaction": "Drug interaction",
+    "serious": "serious",
+    "received": "2025-05-31",
+    "country": "poland"
+  },
+  {
+    "case_id": 25381915,
+    "primary_reaction": "Dizziness",
+    "serious": "serious",
+    "received": "2025-05-31",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 25381958,
+    "primary_reaction": "Contusion",
+    "serious": "serious",
+    "received": "2025-05-31",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 25382381,
+    "primary_reaction": "Drug ineffective",
+    "serious": "serious",
+    "received": "2025-06-01",
+    "country": "germany"
+  },
+  {
+    "case_id": 25388281,
+    "primary_reaction": "Anaemia",
+    "serious": "serious",
+    "received": "2025-06-03",
+    "country": "portugal"
+  },
+  {
+    "case_id": 25388525,
+    "primary_reaction": "Abdominal distension",
+    "serious": "serious",
+    "received": "2025-06-03",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 25388850,
+    "primary_reaction": "Clostridium difficile infection",
+    "serious": "serious",
+    "received": "2025-06-03",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 25389249,
+    "primary_reaction": "Drug ineffective",
+    "serious": "serious",
+    "received": "2025-06-03",
+    "country": "france"
+  },
+  {
+    "case_id": 25389536,
+    "primary_reaction": "Drug ineffective",
+    "serious": "serious",
+    "received": "2025-06-03",
+    "country": "spain"
+  },
+  {
+    "case_id": 25389670,
+    "primary_reaction": "Atrial fibrillation",
+    "serious": "serious",
+    "received": "2025-06-03",
+    "country": "united states"
+  },
+  {
+    "case_id": 25393094,
+    "primary_reaction": "Hypertriglyceridaemia",
+    "serious": "serious",
+    "received": "2025-06-04",
+    "country": "italy"
+  },
+  {
+    "case_id": 25393833,
+    "primary_reaction": "Dysphagia",
+    "serious": "serious",
+    "received": "2025-06-04",
+    "country": "sweden"
+  },
+  {
+    "case_id": 25393936,
+    "primary_reaction": "Acute kidney injury",
+    "serious": "serious",
+    "received": "2025-06-04",
+    "country": "italy"
+  },
+  {
+    "case_id": 25394964,
+    "primary_reaction": "Acute kidney injury",
+    "serious": "serious",
+    "received": "2025-06-04",
+    "country": "france"
+  },
+  {
+    "case_id": 25395270,
+    "primary_reaction": "Liver function test abnormal",
+    "serious": "serious",
+    "received": "2025-06-04",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 25400327,
+    "primary_reaction": "Haematochezia",
+    "serious": "serious",
+    "received": "2025-06-05",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 25400397,
+    "primary_reaction": "Acute kidney injury",
+    "serious": "serious",
+    "received": "2025-06-05",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 25400812,
+    "primary_reaction": "Fatigue",
+    "serious": "serious",
+    "received": "2025-06-05",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 25401071,
+    "primary_reaction": "Bradycardia",
+    "serious": "serious",
+    "received": "2025-06-05",
+    "country": "poland"
+  },
+  {
+    "case_id": 25404945,
+    "primary_reaction": "Cardiogenic shock",
+    "serious": "serious",
+    "received": "2025-06-06",
+    "country": "france"
+  },
+  {
+    "case_id": 25405117,
+    "primary_reaction": "Diplegia",
+    "serious": "serious",
+    "received": "2025-06-06",
+    "country": "france"
+  },
+  {
+    "case_id": 25406074,
+    "primary_reaction": "Drug reaction with eosinophilia and systemic symptoms",
+    "serious": "serious",
+    "received": "2025-06-06",
+    "country": "france"
+  },
+  {
+    "case_id": 25409056,
+    "primary_reaction": "Atrial fibrillation",
+    "serious": "serious",
+    "received": "2025-06-07",
+    "country": "france"
+  },
+  {
+    "case_id": 25409237,
+    "primary_reaction": "Acute kidney injury",
+    "serious": "serious",
+    "received": "2025-06-07",
+    "country": "france"
+  },
+  {
+    "case_id": 25409243,
+    "primary_reaction": "Subacute cutaneous lupus erythematosus",
+    "serious": "serious",
+    "received": "2025-06-07",
+    "country": "france"
+  },
+  {
+    "case_id": 25409374,
+    "primary_reaction": "Brain fog",
+    "serious": "serious",
+    "received": "2025-06-07",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 25409428,
+    "primary_reaction": "Dyspnoea",
+    "serious": "serious",
+    "received": "2025-06-07",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 25410761,
+    "primary_reaction": "Acute kidney injury",
+    "serious": "serious",
+    "received": "2025-06-09",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 25411668,
+    "primary_reaction": "Dizziness",
+    "serious": "serious",
+    "received": "2025-06-09",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 25412577,
+    "primary_reaction": "Drug ineffective",
+    "serious": "serious",
+    "received": "2025-06-09",
+    "country": "italy"
+  },
+  {
+    "case_id": 25422712,
+    "primary_reaction": "Blood pressure increased",
+    "serious": "serious",
+    "received": "2025-06-11",
+    "country": "italy"
+  },
+  {
+    "case_id": 25428113,
+    "primary_reaction": "Arthralgia",
+    "serious": "serious",
+    "received": "2025-06-12",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 25428644,
+    "primary_reaction": "Drug ineffective",
+    "serious": "serious",
+    "received": "2025-06-12",
+    "country": "poland"
+  },
+  {
+    "case_id": 25428646,
+    "primary_reaction": "Arthralgia",
+    "serious": "serious",
+    "received": "2025-06-12",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 25432209,
+    "primary_reaction": "Delirium",
+    "serious": "serious",
+    "received": "2025-06-13",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 25432749,
+    "primary_reaction": "Fatigue",
+    "serious": "serious",
+    "received": "2025-06-13",
+    "country": "germany"
+  },
+  {
+    "case_id": 25432788,
+    "primary_reaction": "Chest discomfort",
+    "serious": "serious",
+    "received": "2025-06-13",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 25437825,
+    "primary_reaction": "Infarction",
+    "serious": "serious",
+    "received": "2025-06-16",
+    "country": "poland"
+  },
+  {
+    "case_id": 25438412,
+    "primary_reaction": "Epistaxis",
+    "serious": "serious",
+    "received": "2025-06-16",
+    "country": "france"
+  },
+  {
+    "case_id": 25439832,
+    "primary_reaction": "Acute kidney injury",
+    "serious": "serious",
+    "received": "2025-06-16",
+    "country": "italy"
+  },
+  {
+    "case_id": 25442830,
+    "primary_reaction": "Condition aggravated",
+    "serious": "serious",
+    "received": "2025-06-17",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 25443131,
+    "primary_reaction": "Asthenia",
+    "serious": "serious",
+    "received": "2025-06-17",
+    "country": "france"
+  },
+  {
+    "case_id": 25443354,
+    "primary_reaction": "Condition aggravated",
+    "serious": "serious",
+    "received": "2025-06-17",
+    "country": "france"
+  },
+  {
+    "case_id": 25444366,
+    "primary_reaction": "Liver disorder",
+    "serious": "serious",
+    "received": "2025-06-17",
+    "country": "france"
+  },
+  {
+    "case_id": 25444430,
+    "primary_reaction": "Confusional state",
+    "serious": "serious",
+    "received": "2025-06-17",
+    "country": "belgium"
+  },
+  {
+    "case_id": 25445448,
+    "primary_reaction": "Cholestasis",
+    "serious": "serious",
+    "received": "2025-06-17",
+    "country": "france"
+  },
+  {
+    "case_id": 25448818,
+    "primary_reaction": "Confusional state",
+    "serious": "serious",
+    "received": "2025-06-18",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 25450050,
+    "primary_reaction": "Bradycardia",
+    "serious": "serious",
+    "received": "2025-06-18",
+    "country": "france"
+  },
+  {
+    "case_id": 25453501,
+    "primary_reaction": "Diarrhoea",
+    "serious": "serious",
+    "received": "2025-06-19",
+    "country": "eu"
+  },
+  {
+    "case_id": 25453723,
+    "primary_reaction": "Joint swelling",
+    "serious": "serious",
+    "received": "2025-06-19",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 25453725,
+    "primary_reaction": "Duodenal ulcer",
+    "serious": "serious",
+    "received": "2025-06-19",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 25453820,
+    "primary_reaction": "Bradycardia",
+    "serious": "serious",
+    "received": "2025-06-19",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 25453840,
+    "primary_reaction": "Bradycardia",
+    "serious": "serious",
+    "received": "2025-06-19",
+    "country": "poland"
+  },
+  {
+    "case_id": 25454348,
+    "primary_reaction": "Neuropathy peripheral",
+    "serious": "serious",
+    "received": "2025-06-19",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 25454410,
+    "primary_reaction": "Alanine aminotransferase increased",
+    "serious": "serious",
+    "received": "2025-06-19",
+    "country": "italy"
+  },
+  {
+    "case_id": 25454690,
+    "primary_reaction": "Atrial septal defect",
+    "serious": "serious",
+    "received": "2025-06-19",
+    "country": "germany"
+  },
+  {
+    "case_id": 25455490,
+    "primary_reaction": "Asthenia",
+    "serious": "serious",
+    "received": "2025-06-19",
+    "country": "poland"
+  },
+  {
+    "case_id": 25455510,
+    "primary_reaction": "Therapy non-responder",
+    "serious": "serious",
+    "received": "2025-06-19",
+    "country": "canada"
+  },
+  {
+    "case_id": 25459553,
+    "primary_reaction": "Pneumonitis",
+    "serious": "serious",
+    "received": "2025-06-20",
+    "country": "spain"
+  },
+  {
+    "case_id": 25459633,
+    "primary_reaction": "Dyslipidaemia",
+    "serious": "serious",
+    "received": "2025-06-20",
+    "country": "france"
+  },
+  {
+    "case_id": 25459724,
+    "primary_reaction": "Agitation",
+    "serious": "serious",
+    "received": "2025-06-20",
+    "country": "germany"
+  },
+  {
+    "case_id": 25460310,
+    "primary_reaction": "Condition aggravated",
+    "serious": "serious",
+    "received": "2025-06-20",
+    "country": "RO"
+  },
+  {
+    "case_id": 25461380,
+    "primary_reaction": "Febrile bone marrow aplasia",
+    "serious": "serious",
+    "received": "2025-06-20",
+    "country": "france"
+  },
+  {
+    "case_id": 25461442,
+    "primary_reaction": "Off label use",
+    "serious": "serious",
+    "received": "2025-06-20",
+    "country": "italy"
+  },
+  {
+    "case_id": 25461487,
+    "primary_reaction": "Serotonin syndrome",
+    "serious": "serious",
+    "received": "2025-06-20",
+    "country": "france"
+  },
+  {
+    "case_id": 25463792,
+    "primary_reaction": "Polyneuropathy",
+    "serious": "serious",
+    "received": "2025-06-21",
+    "country": "germany"
+  },
+  {
+    "case_id": 25463940,
+    "primary_reaction": "Anaemia",
+    "serious": "serious",
+    "received": "2025-06-21",
+    "country": "eu"
+  },
+  {
+    "case_id": 25464187,
+    "primary_reaction": "Exposure during pregnancy",
+    "serious": "serious",
+    "received": "2025-06-21",
+    "country": "SA"
+  },
+  {
+    "case_id": 25464227,
+    "primary_reaction": "Ischaemic nephropathy",
+    "serious": "serious",
+    "received": "2025-06-21",
+    "country": "poland"
+  },
+  {
+    "case_id": 25464251,
+    "primary_reaction": "Cerebrovascular accident",
+    "serious": "serious",
+    "received": "2025-06-21",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 25464386,
+    "primary_reaction": "Foetal exposure during pregnancy",
+    "serious": "serious",
+    "received": "2025-06-21",
+    "country": "SA"
+  },
+  {
+    "case_id": 25464802,
+    "primary_reaction": "Neoplasm progression",
+    "serious": "serious",
+    "received": "2025-06-22",
+    "country": "spain"
+  },
+  {
+    "case_id": 25465662,
+    "primary_reaction": "Angioedema",
+    "serious": "serious",
+    "received": "2025-06-23",
+    "country": "france"
+  },
+  {
+    "case_id": 25470506,
+    "primary_reaction": "Acute hepatic failure",
+    "serious": "serious",
+    "received": "2025-06-24",
+    "country": "france"
+  },
+  {
+    "case_id": 25474438,
+    "primary_reaction": "Anaemia",
+    "serious": "serious",
+    "received": "2025-06-24",
+    "country": "eu"
+  },
+  {
+    "case_id": 25477178,
+    "primary_reaction": "Acute myocardial infarction",
+    "serious": "serious",
+    "received": "2025-06-25",
+    "country": "spain"
+  },
+  {
+    "case_id": 25482289,
+    "primary_reaction": "Skin reaction",
+    "serious": "serious",
+    "received": "2025-06-26",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 25483112,
+    "primary_reaction": "Asthenia",
+    "serious": "serious",
+    "received": "2025-06-26",
+    "country": "sweden"
+  },
+  {
+    "case_id": 25483406,
+    "primary_reaction": "Acute kidney injury",
+    "serious": "serious",
+    "received": "2025-06-26",
+    "country": "france"
+  },
+  {
+    "case_id": 25484278,
+    "primary_reaction": "Acute kidney injury",
+    "serious": "serious",
+    "received": "2025-06-26",
+    "country": "spain"
+  },
+  {
+    "case_id": 25486746,
+    "primary_reaction": "Anaemia postoperative",
+    "serious": "serious",
+    "received": "2025-06-27",
+    "country": "eu"
+  },
+  {
+    "case_id": 25487893,
+    "primary_reaction": "Drug interaction",
+    "serious": "serious",
+    "received": "2025-06-27",
+    "country": "france"
+  },
+  {
+    "case_id": 25487953,
+    "primary_reaction": "Dyspnoea",
+    "serious": "serious",
+    "received": "2025-06-27",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 25490087,
+    "primary_reaction": "Pain in extremity",
+    "serious": "serious",
+    "received": "2025-06-28",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 25493751,
+    "primary_reaction": "Eye injury",
+    "serious": "serious",
+    "received": "2025-06-30",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 25493912,
+    "primary_reaction": "Sinus bradycardia",
+    "serious": "serious",
+    "received": "2025-06-30",
+    "country": "spain"
+  },
+  {
+    "case_id": 25496565,
+    "primary_reaction": "Dysphonia",
+    "serious": "serious",
+    "received": "2025-06-30",
+    "country": "france"
+  },
+  {
+    "case_id": 25496720,
+    "primary_reaction": "Asthenia",
+    "serious": "serious",
+    "received": "2025-07-01",
+    "country": "eu"
+  },
+  {
+    "case_id": 25497099,
+    "primary_reaction": "Drug reaction with eosinophilia and systemic symptoms",
+    "serious": "serious",
+    "received": "2025-07-01",
+    "country": "eu"
+  },
+  {
+    "case_id": 25497984,
+    "primary_reaction": "Anxiety",
+    "serious": "serious",
+    "received": "2025-07-01",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 25497986,
+    "primary_reaction": "Joint swelling",
+    "serious": "serious",
+    "received": "2025-07-01",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 25497997,
+    "primary_reaction": "Chronic cutaneous lupus erythematosus",
+    "serious": "serious",
+    "received": "2025-07-01",
+    "country": "eu"
+  },
+  {
+    "case_id": 25498826,
+    "primary_reaction": "Anaphylactic reaction",
+    "serious": "serious",
+    "received": "2025-07-01",
+    "country": "eu"
+  },
+  {
+    "case_id": 25499429,
+    "primary_reaction": "Generalised tonic-clonic seizure",
+    "serious": "serious",
+    "received": "2025-07-01",
+    "country": "eu"
+  },
+  {
+    "case_id": 25500305,
+    "primary_reaction": "Chronic inflammatory response syndrome",
+    "serious": "serious",
+    "received": "2025-07-01",
+    "country": "eu"
+  },
+  {
+    "case_id": 25502017,
+    "primary_reaction": "Asthenia",
+    "serious": "serious",
+    "received": "2025-07-02",
+    "country": "eu"
+  },
+  {
+    "case_id": 25502579,
+    "primary_reaction": "Maternal exposure during pregnancy",
+    "serious": "serious",
+    "received": "2025-07-02",
+    "country": "eu"
+  },
+  {
+    "case_id": 25502657,
+    "primary_reaction": "Cardiogenic shock",
+    "serious": "serious",
+    "received": "2025-07-02",
+    "country": "eu"
+  },
+  {
+    "case_id": 25502688,
+    "primary_reaction": "Blood cholesterol increased",
+    "serious": "serious",
+    "received": "2025-07-02",
+    "country": "eu"
+  },
+  {
+    "case_id": 25502988,
+    "primary_reaction": "Blood potassium decreased",
+    "serious": "serious",
+    "received": "2025-07-02",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 25503311,
+    "primary_reaction": "Drug ineffective",
+    "serious": "not serious",
+    "received": "2025-07-02",
+    "country": "united states"
+  },
+  {
+    "case_id": 25508155,
+    "primary_reaction": "Superficial vein thrombosis",
+    "serious": "serious",
+    "received": "2025-07-03",
+    "country": "eu"
+  },
+  {
+    "case_id": 25509197,
+    "primary_reaction": "Cholestatic liver injury",
+    "serious": "serious",
+    "received": "2025-07-03",
+    "country": "eu"
+  },
+  {
+    "case_id": 25516706,
+    "primary_reaction": "Gastritis",
+    "serious": "serious",
+    "received": "2025-07-04",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 25517207,
+    "primary_reaction": "Abnormal dreams",
+    "serious": "serious",
+    "received": "2025-07-04",
+    "country": "eu"
+  },
+  {
+    "case_id": 25518899,
+    "primary_reaction": "Abdominal discomfort",
+    "serious": "serious",
+    "received": "2025-07-04",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 25520827,
+    "primary_reaction": "Amnesia",
+    "serious": "serious",
+    "received": "2025-07-05",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 25520863,
+    "primary_reaction": "Bradycardia",
+    "serious": "serious",
+    "received": "2025-07-05",
+    "country": "eu"
+  },
+  {
+    "case_id": 25521160,
+    "primary_reaction": "Drug interaction",
+    "serious": "serious",
+    "received": "2025-07-05",
+    "country": "eu"
+  },
+  {
+    "case_id": 25521499,
+    "primary_reaction": "Urticaria papular",
+    "serious": "serious",
+    "received": "2025-07-06",
+    "country": "eu"
+  },
+  {
+    "case_id": 25521504,
+    "primary_reaction": "Malignant neoplasm progression",
+    "serious": "serious",
+    "received": "2025-07-06",
+    "country": "eu"
+  },
+  {
+    "case_id": 25521507,
+    "primary_reaction": "Epilepsy",
+    "serious": "serious",
+    "received": "2025-07-06",
+    "country": "eu"
+  },
+  {
+    "case_id": 25523170,
+    "primary_reaction": "Urinary retention",
+    "serious": "serious",
+    "received": "2025-07-07",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 25523210,
+    "primary_reaction": "Respiratory failure",
+    "serious": "serious",
+    "received": "2025-07-07",
+    "country": "eu"
+  },
+  {
+    "case_id": 25523238,
+    "primary_reaction": "Vasculitis",
+    "serious": "serious",
+    "received": "2025-07-07",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 25523341,
+    "primary_reaction": "Toxicity to various agents",
+    "serious": "serious",
+    "received": "2025-07-07",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 25528355,
+    "primary_reaction": "Arteriosclerosis coronary artery",
+    "serious": "serious",
+    "received": "2025-07-08",
+    "country": "eu"
+  },
+  {
+    "case_id": 25528383,
+    "primary_reaction": "Ejection fraction decreased",
+    "serious": "serious",
+    "received": "2025-07-08",
+    "country": "eu"
+  },
+  {
+    "case_id": 25528810,
+    "primary_reaction": "Aphasia",
+    "serious": "serious",
+    "received": "2025-07-08",
+    "country": "eu"
+  },
+  {
+    "case_id": 25531830,
+    "primary_reaction": "Inappropriate antidiuretic hormone secretion",
+    "serious": "serious",
+    "received": "2025-07-09",
+    "country": "eu"
+  },
+  {
+    "case_id": 25532154,
+    "primary_reaction": "Wrong patient",
+    "serious": "serious",
+    "received": "2025-07-09",
+    "country": "eu"
+  },
+  {
+    "case_id": 25532201,
+    "primary_reaction": "Psoriasis",
+    "serious": "serious",
+    "received": "2025-07-09",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 25532382,
+    "primary_reaction": "Calciphylaxis",
+    "serious": "serious",
+    "received": "2025-07-09",
+    "country": "eu"
+  },
+  {
+    "case_id": 25533151,
+    "primary_reaction": "Acquired haemophilia",
+    "serious": "serious",
+    "received": "2025-07-09",
+    "country": "eu"
+  },
+  {
+    "case_id": 25533545,
+    "primary_reaction": "Autoimmune myositis",
+    "serious": "serious",
+    "received": "2025-07-09",
+    "country": "eu"
+  },
+  {
+    "case_id": 25533807,
+    "primary_reaction": "Medication error",
+    "serious": "serious",
+    "received": "2025-07-09",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 25534452,
+    "primary_reaction": "Anxiety",
+    "serious": "serious",
+    "received": "2025-07-09",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 25539035,
+    "primary_reaction": "Asthenia",
+    "serious": "serious",
+    "received": "2025-07-10",
+    "country": "eu"
+  },
+  {
+    "case_id": 25539068,
+    "primary_reaction": "Mouth swelling",
+    "serious": "serious",
+    "received": "2025-07-10",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 25539296,
+    "primary_reaction": "Hyperbilirubinaemia",
+    "serious": "serious",
+    "received": "2025-07-10",
+    "country": "eu"
+  },
+  {
+    "case_id": 25541512,
+    "primary_reaction": "Abdominal distension",
+    "serious": "serious",
+    "received": "2025-07-11",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 25542374,
+    "primary_reaction": "Atrioventricular block",
+    "serious": "serious",
+    "received": "2025-07-11",
+    "country": "eu"
+  },
+  {
+    "case_id": 25542615,
+    "primary_reaction": "Blood thyroid stimulating hormone decreased",
+    "serious": "serious",
+    "received": "2025-07-11",
+    "country": "eu"
+  },
+  {
+    "case_id": 25542675,
+    "primary_reaction": "Dizziness",
+    "serious": "serious",
+    "received": "2025-07-11",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 25543687,
+    "primary_reaction": "Condition aggravated",
+    "serious": "serious",
+    "received": "2025-07-11",
+    "country": "eu"
+  },
+  {
+    "case_id": 25546158,
+    "primary_reaction": "Blister",
+    "serious": "serious",
+    "received": "2025-07-13",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 25547806,
+    "primary_reaction": "Hepatic cytolysis",
+    "serious": "serious",
+    "received": "2025-07-14",
+    "country": "eu"
+  },
+  {
+    "case_id": 25548024,
+    "primary_reaction": "Atrioventricular block",
+    "serious": "serious",
+    "received": "2025-07-14",
+    "country": "eu"
+  },
+  {
+    "case_id": 25552003,
+    "primary_reaction": "Malaise",
+    "serious": "serious",
+    "received": "2025-07-14",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 25552485,
+    "primary_reaction": "Drug interaction",
+    "serious": "serious",
+    "received": "2025-07-15",
+    "country": "eu"
+  },
+  {
+    "case_id": 25552852,
+    "primary_reaction": "Acute generalised exanthematous pustulosis",
+    "serious": "serious",
+    "received": "2025-07-15",
+    "country": "eu"
+  },
+  {
+    "case_id": 25553656,
+    "primary_reaction": "Acute myocardial infarction",
+    "serious": "serious",
+    "received": "2025-07-15",
+    "country": "eu"
+  },
+  {
+    "case_id": 25553731,
+    "primary_reaction": "Acute kidney injury",
+    "serious": "serious",
+    "received": "2025-07-15",
+    "country": "eu"
+  },
+  {
+    "case_id": 25553978,
+    "primary_reaction": "Gastrointestinal haemorrhage",
+    "serious": "serious",
+    "received": "2025-07-15",
+    "country": "eu"
+  },
+  {
+    "case_id": 25563974,
+    "primary_reaction": "Anaemia",
+    "serious": "serious",
+    "received": "2025-07-16",
+    "country": "eu"
+  },
+  {
+    "case_id": 25564765,
+    "primary_reaction": "Sinus bradycardia",
+    "serious": "serious",
+    "received": "2025-07-16",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 25565161,
+    "primary_reaction": "Cerebellar syndrome",
+    "serious": "serious",
+    "received": "2025-07-16",
+    "country": "eu"
+  },
+  {
+    "case_id": 25565299,
+    "primary_reaction": "Cytopenia",
+    "serious": "serious",
+    "received": "2025-07-16",
+    "country": "eu"
+  },
+  {
+    "case_id": 25565564,
+    "primary_reaction": "Drug interaction",
+    "serious": "serious",
+    "received": "2025-07-16",
+    "country": "eu"
+  },
+  {
+    "case_id": 25570132,
+    "primary_reaction": "Aura",
+    "serious": "serious",
+    "received": "2025-07-17",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 25570254,
+    "primary_reaction": "Dysphonia",
+    "serious": "serious",
+    "received": "2025-07-17",
+    "country": "eu"
+  },
+  {
+    "case_id": 25570823,
+    "primary_reaction": "Subarachnoid haemorrhage",
+    "serious": "serious",
+    "received": "2025-07-17",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 25571526,
+    "primary_reaction": "Gastrointestinal tract mucosal pigmentation",
+    "serious": "serious",
+    "received": "2025-07-17",
+    "country": "australia"
+  },
+  {
+    "case_id": 25571733,
+    "primary_reaction": "Abdominal pain",
+    "serious": "serious",
+    "received": "2025-07-17",
+    "country": "eu"
+  },
+  {
+    "case_id": 25571836,
+    "primary_reaction": "Hepatotoxicity",
+    "serious": "serious",
+    "received": "2025-07-17",
+    "country": "eu"
+  },
+  {
+    "case_id": 25575675,
+    "primary_reaction": "Suicidal ideation",
+    "serious": "serious",
+    "received": "2025-07-18",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 25575856,
+    "primary_reaction": "Bradycardia",
+    "serious": "serious",
+    "received": "2025-07-18",
+    "country": "eu"
+  },
+  {
+    "case_id": 25576229,
+    "primary_reaction": "Oedema peripheral",
+    "serious": "serious",
+    "received": "2025-07-18",
+    "country": "eu"
+  },
+  {
+    "case_id": 25576857,
+    "primary_reaction": "Condition aggravated",
+    "serious": "serious",
+    "received": "2025-07-18",
+    "country": "eu"
+  },
+  {
+    "case_id": 25581884,
+    "primary_reaction": "Alopecia",
+    "serious": "serious",
+    "received": "2025-07-19",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 25581942,
+    "primary_reaction": "Death",
+    "serious": "serious",
+    "received": "2025-07-19",
+    "country": "eu"
+  },
+  {
+    "case_id": 25582038,
+    "primary_reaction": "Bradycardia",
+    "serious": "serious",
+    "received": "2025-07-19",
+    "country": "eu"
+  },
+  {
+    "case_id": 25582293,
+    "primary_reaction": "Muscle spasms",
+    "serious": "serious",
+    "received": "2025-07-20",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 25582496,
+    "primary_reaction": "Septic shock",
+    "serious": "serious",
+    "received": "2025-07-20",
+    "country": "eu"
+  },
+  {
+    "case_id": 25584646,
+    "primary_reaction": "Drug ineffective",
+    "serious": "serious",
+    "received": "2025-07-21",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 25585570,
+    "primary_reaction": "Cardiac failure",
+    "serious": "serious",
+    "received": "2025-07-21",
+    "country": "eu"
+  },
+  {
+    "case_id": 25588310,
+    "primary_reaction": "Abdominal pain",
+    "serious": "serious",
+    "received": "2025-07-22",
+    "country": "eu"
+  },
+  {
+    "case_id": 25588314,
+    "primary_reaction": "Bradycardia",
+    "serious": "serious",
+    "received": "2025-07-22",
+    "country": "eu"
+  },
+  {
+    "case_id": 25588869,
+    "primary_reaction": "Syncope",
+    "serious": "serious",
+    "received": "2025-07-22",
+    "country": "eu"
+  },
+  {
+    "case_id": 25589993,
+    "primary_reaction": "Diarrhoea",
+    "serious": "serious",
+    "received": "2025-07-22",
+    "country": "eu"
+  },
+  {
+    "case_id": 25595247,
+    "primary_reaction": "Raynaud^s phenomenon",
+    "serious": "serious",
+    "received": "2025-07-23",
+    "country": "eu"
+  },
+  {
+    "case_id": 25595339,
+    "primary_reaction": "Ischaemic stroke",
+    "serious": "serious",
+    "received": "2025-07-23",
+    "country": "eu"
+  },
+  {
+    "case_id": 25595841,
+    "primary_reaction": "Atrioventricular block complete",
+    "serious": "serious",
+    "received": "2025-07-23",
+    "country": "eu"
+  },
+  {
+    "case_id": 25595958,
+    "primary_reaction": "Hepatotoxicity",
+    "serious": "serious",
+    "received": "2025-07-23",
+    "country": "eu"
+  },
+  {
+    "case_id": 25595977,
+    "primary_reaction": "Atrioventricular block",
+    "serious": "serious",
+    "received": "2025-07-23",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 25599214,
+    "primary_reaction": "Gastric ulcer",
+    "serious": "serious",
+    "received": "2025-07-24",
+    "country": "eu"
+  },
+  {
+    "case_id": 25599366,
+    "primary_reaction": "Hepatitis acute",
+    "serious": "serious",
+    "received": "2025-07-24",
+    "country": "eu"
+  },
+  {
+    "case_id": 25604532,
+    "primary_reaction": "Tubulointerstitial nephritis",
+    "serious": "serious",
+    "received": "2025-07-25",
+    "country": "eu"
+  },
+  {
+    "case_id": 25608501,
+    "primary_reaction": "Arthralgia",
+    "serious": "serious",
+    "received": "2025-07-26",
+    "country": "eu"
+  },
+  {
+    "case_id": 25611114,
+    "primary_reaction": "Adverse drug reaction",
+    "serious": "serious",
+    "received": "2025-07-28",
+    "country": "eu"
+  },
+  {
+    "case_id": 25611176,
+    "primary_reaction": "Musculoskeletal stiffness",
+    "serious": "serious",
+    "received": "2025-07-28",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 25615880,
+    "primary_reaction": "Dehydration",
+    "serious": "serious",
+    "received": "2025-07-29",
+    "country": "eu"
+  },
+  {
+    "case_id": 25615980,
+    "primary_reaction": "Genital ulceration",
+    "serious": "serious",
+    "received": "2025-07-29",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 25616798,
+    "primary_reaction": "Cholestasis",
+    "serious": "serious",
+    "received": "2025-07-29",
+    "country": "eu"
+  },
+  {
+    "case_id": 25616836,
+    "primary_reaction": "Basal cell carcinoma",
+    "serious": "serious",
+    "received": "2025-07-29",
+    "country": "eu"
+  },
+  {
+    "case_id": 25616903,
+    "primary_reaction": "Abdominal pain",
+    "serious": "serious",
+    "received": "2025-07-29",
+    "country": "eu"
+  },
+  {
+    "case_id": 25616932,
+    "primary_reaction": "Eyelid oedema",
+    "serious": "serious",
+    "received": "2025-07-29",
+    "country": "eu"
+  },
+  {
+    "case_id": 25620389,
+    "primary_reaction": "Cardio-respiratory arrest",
+    "serious": "serious",
+    "received": "2025-07-30",
+    "country": "eu"
+  },
+  {
+    "case_id": 25620624,
+    "primary_reaction": "Herpes zoster",
+    "serious": "serious",
+    "received": "2025-07-30",
+    "country": "eu"
+  },
+  {
+    "case_id": 25620719,
+    "primary_reaction": "Alcohol interaction",
+    "serious": "serious",
+    "received": "2025-07-30",
+    "country": "eu"
+  },
+  {
+    "case_id": 25621964,
+    "primary_reaction": "Agranulocytosis",
+    "serious": "serious",
+    "received": "2025-07-30",
+    "country": "eu"
+  },
+  {
+    "case_id": 25622114,
+    "primary_reaction": "Cardiogenic shock",
+    "serious": "serious",
+    "received": "2025-07-30",
+    "country": "eu"
+  },
+  {
+    "case_id": 25625581,
+    "primary_reaction": "Accidental overdose",
+    "serious": "serious",
+    "received": "2025-07-31",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 25626610,
+    "primary_reaction": "Drug ineffective",
+    "serious": "serious",
+    "received": "2025-07-31",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 25626868,
+    "primary_reaction": "Drug interaction",
+    "serious": "serious",
+    "received": "2025-07-31",
+    "country": "eu"
+  },
+  {
+    "case_id": 25627510,
+    "primary_reaction": "Acute myocardial infarction",
+    "serious": "serious",
+    "received": "2025-07-31",
+    "country": "eu"
+  },
+  {
+    "case_id": 25631192,
+    "primary_reaction": "Anxiety",
+    "serious": "serious",
+    "received": "2025-08-01",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 25635934,
+    "primary_reaction": "Cough",
+    "serious": "serious",
+    "received": "2025-08-03",
+    "country": "eu"
+  },
+  {
+    "case_id": 25637229,
+    "primary_reaction": "Decreased appetite",
+    "serious": "serious",
+    "received": "2025-08-04",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 25638178,
+    "primary_reaction": "Hyperglycaemia",
+    "serious": "serious",
+    "received": "2025-08-04",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 25638316,
+    "primary_reaction": "Muscle rigidity",
+    "serious": "serious",
+    "received": "2025-08-04",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 25642621,
+    "primary_reaction": "Arthralgia",
+    "serious": "serious",
+    "received": "2025-08-05",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 25642687,
+    "primary_reaction": "Balance disorder",
+    "serious": "serious",
+    "received": "2025-08-05",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 25642951,
+    "primary_reaction": "Diarrhoea",
+    "serious": "serious",
+    "received": "2025-08-05",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 25643008,
+    "primary_reaction": "Adverse event",
+    "serious": "serious",
+    "received": "2025-08-05",
+    "country": "eu"
+  },
+  {
+    "case_id": 25643903,
+    "primary_reaction": "Therapy non-responder",
+    "serious": "serious",
+    "received": "2025-08-05",
+    "country": "eu"
+  },
+  {
+    "case_id": 25643954,
+    "primary_reaction": "Pancytopenia",
+    "serious": "serious",
+    "received": "2025-08-05",
+    "country": "eu"
+  },
+  {
+    "case_id": 25644154,
+    "primary_reaction": "Epistaxis",
+    "serious": "serious",
+    "received": "2025-08-05",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 25647220,
+    "primary_reaction": "Acute kidney injury",
+    "serious": "serious",
+    "received": "2025-08-06",
+    "country": "eu"
+  },
+  {
+    "case_id": 25647682,
+    "primary_reaction": "Acute kidney injury",
+    "serious": "serious",
+    "received": "2025-08-06",
+    "country": "eu"
+  },
+  {
+    "case_id": 25649473,
+    "primary_reaction": "Abnormal weight gain",
+    "serious": "serious",
+    "received": "2025-08-06",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 25654415,
+    "primary_reaction": "Acute kidney injury",
+    "serious": "serious",
+    "received": "2025-08-07",
+    "country": "eu"
+  },
+  {
+    "case_id": 25654484,
+    "primary_reaction": "Acute kidney injury",
+    "serious": "serious",
+    "received": "2025-08-07",
+    "country": "eu"
+  },
+  {
+    "case_id": 25658366,
+    "primary_reaction": "Anal fissure",
+    "serious": "serious",
+    "received": "2025-08-08",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 25658721,
+    "primary_reaction": "Joint swelling",
+    "serious": "serious",
+    "received": "2025-08-08",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 25658941,
+    "primary_reaction": "Lip oedema",
+    "serious": "serious",
+    "received": "2025-08-08",
+    "country": "eu"
+  },
+  {
+    "case_id": 25658980,
+    "primary_reaction": "Bradycardia",
+    "serious": "serious",
+    "received": "2025-08-08",
+    "country": "eu"
+  },
+  {
+    "case_id": 25669701,
+    "primary_reaction": "Hyperkalaemia",
+    "serious": "serious",
+    "received": "2025-08-12",
+    "country": "eu"
+  },
+  {
+    "case_id": 25674938,
+    "primary_reaction": "Acute kidney injury",
+    "serious": "serious",
+    "received": "2025-08-13",
+    "country": "eu"
+  },
+  {
+    "case_id": 25678941,
+    "primary_reaction": "Drug interaction",
+    "serious": "serious",
+    "received": "2025-08-14",
+    "country": "eu"
+  },
+  {
+    "case_id": 25679791,
+    "primary_reaction": "Brain injury",
+    "serious": "serious",
+    "received": "2025-08-14",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 25679800,
+    "primary_reaction": "Bradyarrhythmia",
+    "serious": "serious",
+    "received": "2025-08-14",
+    "country": "eu"
+  },
+  {
+    "case_id": 25684646,
+    "primary_reaction": "Epistaxis",
+    "serious": "serious",
+    "received": "2025-08-15",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 25684730,
+    "primary_reaction": "Acute kidney injury",
+    "serious": "serious",
+    "received": "2025-08-15",
+    "country": "eu"
+  },
+  {
+    "case_id": 25686817,
+    "primary_reaction": "Asthenia",
+    "serious": "serious",
+    "received": "2025-08-16",
+    "country": "eu"
+  },
+  {
+    "case_id": 25686979,
+    "primary_reaction": "Arterial occlusive disease",
+    "serious": "serious",
+    "received": "2025-08-16",
+    "country": "eu"
+  },
+  {
+    "case_id": 25686995,
+    "primary_reaction": "Foetal exposure during pregnancy",
+    "serious": "serious",
+    "received": "2025-08-16",
+    "country": "eu"
+  },
+  {
+    "case_id": 25687004,
+    "primary_reaction": "Drug ineffective",
+    "serious": "serious",
+    "received": "2025-08-16",
+    "country": "eu"
+  },
+  {
+    "case_id": 25687520,
+    "primary_reaction": "Drug ineffective",
+    "serious": "serious",
+    "received": "2025-08-17",
+    "country": "eu"
+  },
+  {
+    "case_id": 25687522,
+    "primary_reaction": "Discomfort",
+    "serious": "serious",
+    "received": "2025-08-17",
+    "country": "eu"
+  },
+  {
+    "case_id": 25687523,
+    "primary_reaction": "Paraesthesia oral",
+    "serious": "serious",
+    "received": "2025-08-17",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 25688713,
+    "primary_reaction": "Asphyxia",
+    "serious": "serious",
+    "received": "2025-08-18",
+    "country": "eu"
+  },
+  {
+    "case_id": 25689422,
+    "primary_reaction": "Dermatitis bullous",
+    "serious": "serious",
+    "received": "2025-08-18",
+    "country": "eu"
+  },
+  {
+    "case_id": 25698103,
+    "primary_reaction": "Hypomagnesaemia",
+    "serious": "serious",
+    "received": "2025-08-19",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 25698371,
+    "primary_reaction": "Cough",
+    "serious": "serious",
+    "received": "2025-08-19",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 25698586,
+    "primary_reaction": "Coagulation factor deficiency",
+    "serious": "serious",
+    "received": "2025-08-19",
+    "country": "eu"
+  },
+  {
+    "case_id": 25704866,
+    "primary_reaction": "Acute kidney injury",
+    "serious": "serious",
+    "received": "2025-08-20",
+    "country": "eu"
+  },
+  {
+    "case_id": 25705220,
+    "primary_reaction": "Atrioventricular block",
+    "serious": "serious",
+    "received": "2025-08-20",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 25709907,
+    "primary_reaction": "Acute kidney injury",
+    "serious": "serious",
+    "received": "2025-08-21",
+    "country": "eu"
+  },
+  {
+    "case_id": 25715605,
+    "primary_reaction": "Pancytopenia",
+    "serious": "serious",
+    "received": "2025-08-22",
+    "country": "eu"
+  },
+  {
+    "case_id": 25718300,
+    "primary_reaction": "Dyspnoea",
+    "serious": "serious",
+    "received": "2025-08-23",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 25721209,
+    "primary_reaction": "Hypotension",
+    "serious": "serious",
+    "received": "2025-08-25",
+    "country": "eu"
+  },
+  {
+    "case_id": 25721285,
+    "primary_reaction": "Drug ineffective",
+    "serious": "serious",
+    "received": "2025-08-25",
+    "country": "eu"
+  },
+  {
+    "case_id": 25722723,
+    "primary_reaction": "Cheilitis",
+    "serious": "serious",
+    "received": "2025-08-25",
+    "country": "eu"
+  },
+  {
+    "case_id": 25724308,
+    "primary_reaction": "Condition aggravated",
+    "serious": "serious",
+    "received": "2025-08-26",
+    "country": "eu"
+  },
+  {
+    "case_id": 25724320,
+    "primary_reaction": "Anticholinergic effect",
+    "serious": "serious",
+    "received": "2025-08-26",
+    "country": "eu"
+  },
+  {
+    "case_id": 25724984,
+    "primary_reaction": "Discomfort",
+    "serious": "serious",
+    "received": "2025-08-26",
+    "country": "eu"
+  },
+  {
+    "case_id": 25725402,
+    "primary_reaction": "Hiccups",
+    "serious": "serious",
+    "received": "2025-08-26",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 25733394,
+    "primary_reaction": "Bradycardia",
+    "serious": "serious",
+    "received": "2025-08-28",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 25733972,
+    "primary_reaction": "Haematoma",
+    "serious": "serious",
+    "received": "2025-08-28",
+    "country": "eu"
+  },
+  {
+    "case_id": 25734619,
+    "primary_reaction": "Balance disorder",
+    "serious": "serious",
+    "received": "2025-08-28",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 25734623,
+    "primary_reaction": "Dyspnoea",
+    "serious": "serious",
+    "received": "2025-08-28",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 25734654,
+    "primary_reaction": "Acute kidney injury",
+    "serious": "serious",
+    "received": "2025-08-28",
+    "country": "eu"
+  },
+  {
+    "case_id": 25734921,
+    "primary_reaction": "Dyskinesia",
+    "serious": "serious",
+    "received": "2025-08-28",
+    "country": "eu"
+  },
+  {
+    "case_id": 25735161,
+    "primary_reaction": "Abdominal pain upper",
+    "serious": "serious",
+    "received": "2025-08-28",
+    "country": "eu"
+  },
+  {
+    "case_id": 25738427,
+    "primary_reaction": "Agranulocytosis",
+    "serious": "serious",
+    "received": "2025-08-29",
+    "country": "eu"
+  },
+  {
+    "case_id": 25738433,
+    "primary_reaction": "Condition aggravated",
+    "serious": "serious",
+    "received": "2025-08-29",
+    "country": "eu"
+  },
+  {
+    "case_id": 25739941,
+    "primary_reaction": "Drug ineffective",
+    "serious": "serious",
+    "received": "2025-08-29",
+    "country": "eu"
+  },
+  {
+    "case_id": 25740041,
+    "primary_reaction": "Encephalitis",
+    "serious": "serious",
+    "received": "2025-08-29",
+    "country": "eu"
+  },
+  {
+    "case_id": 25740087,
+    "primary_reaction": "Joint swelling",
+    "serious": "serious",
+    "received": "2025-08-29",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 25744485,
+    "primary_reaction": "Lip swelling",
+    "serious": "serious",
+    "received": "2025-09-01",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 25744500,
+    "primary_reaction": "Acute generalised exanthematous pustulosis",
+    "serious": "serious",
+    "received": "2025-09-01",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 25745093,
+    "primary_reaction": "Spontaneous haematoma",
+    "serious": "serious",
+    "received": "2025-09-01",
+    "country": "eu"
+  },
+  {
+    "case_id": 25745094,
+    "primary_reaction": "Atrioventricular block first degree",
+    "serious": "serious",
+    "received": "2025-09-01",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 25745112,
+    "primary_reaction": "Epidural lipomatosis",
+    "serious": "serious",
+    "received": "2025-09-01",
+    "country": "eu"
+  },
+  {
+    "case_id": 25745734,
+    "primary_reaction": "Hypomagnesaemia",
+    "serious": "serious",
+    "received": "2025-09-01",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 25745939,
+    "primary_reaction": "Autonomic nervous system imbalance",
+    "serious": "serious",
+    "received": "2025-09-01",
+    "country": "eu"
+  },
+  {
+    "case_id": 25745996,
+    "primary_reaction": "Fall",
+    "serious": "serious",
+    "received": "2025-09-01",
+    "country": "eu"
+  },
+  {
+    "case_id": 25749000,
+    "primary_reaction": "Anticholinergic effect",
+    "serious": "serious",
+    "received": "2025-09-02",
+    "country": "eu"
+  },
+  {
+    "case_id": 25749459,
+    "primary_reaction": "Febrile neutropenia",
+    "serious": "serious",
+    "received": "2025-09-02",
+    "country": "eu"
+  },
+  {
+    "case_id": 25749606,
+    "primary_reaction": "Angina unstable",
+    "serious": "serious",
+    "received": "2025-09-02",
+    "country": "eu"
+  },
+  {
+    "case_id": 25750061,
+    "primary_reaction": "Arteriospasm coronary",
+    "serious": "serious",
+    "received": "2025-09-02",
+    "country": "eu"
+  },
+  {
+    "case_id": 25750372,
+    "primary_reaction": "Burning sensation",
+    "serious": "serious",
+    "received": "2025-09-02",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 25753756,
+    "primary_reaction": "Acute kidney injury",
+    "serious": "serious",
+    "received": "2025-09-03",
+    "country": "eu"
+  },
+  {
+    "case_id": 25754449,
+    "primary_reaction": "Hepatic function abnormal",
+    "serious": "serious",
+    "received": "2025-09-03",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 25754453,
+    "primary_reaction": "Interstitial lung disease",
+    "serious": "serious",
+    "received": "2025-09-03",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 25754545,
+    "primary_reaction": "Distributive shock",
+    "serious": "serious",
+    "received": "2025-09-03",
+    "country": "eu"
+  },
+  {
+    "case_id": 25773137,
+    "primary_reaction": "Drug interaction",
+    "serious": "serious",
+    "received": "2025-09-08",
+    "country": "canada"
+  },
+  {
+    "case_id": 25776917,
+    "primary_reaction": "Dilated cardiomyopathy",
+    "serious": "serious",
+    "received": "2025-09-09",
+    "country": "eu"
+  },
+  {
+    "case_id": 25784665,
+    "primary_reaction": "Acute kidney injury",
+    "serious": "serious",
+    "received": "2025-09-10",
+    "country": "canada"
+  },
+  {
+    "case_id": 25784897,
+    "primary_reaction": "COVID-19",
+    "serious": "serious",
+    "received": "2025-09-10",
+    "country": "canada"
+  },
+  {
+    "case_id": 25785032,
+    "primary_reaction": "Pruritus",
+    "serious": "serious",
+    "received": "2025-09-10",
+    "country": "canada"
+  },
+  {
+    "case_id": 25785041,
+    "primary_reaction": "Cholestatic liver injury",
+    "serious": "serious",
+    "received": "2025-09-10",
+    "country": "eu"
+  },
+  {
+    "case_id": 25785294,
+    "primary_reaction": "Plasma cell myeloma",
+    "serious": "serious",
+    "received": "2025-09-10",
+    "country": "eu"
+  },
+  {
+    "case_id": 25785418,
+    "primary_reaction": "Epidural lipomatosis",
+    "serious": "serious",
+    "received": "2025-09-10",
+    "country": "eu"
+  },
+  {
+    "case_id": 25789067,
+    "primary_reaction": "Arthralgia",
+    "serious": "serious",
+    "received": "2025-09-11",
+    "country": "canada"
+  },
+  {
+    "case_id": 25789513,
+    "primary_reaction": "COVID-19",
+    "serious": "serious",
+    "received": "2025-09-11",
+    "country": "canada"
+  },
+  {
+    "case_id": 25789916,
+    "primary_reaction": "Acute kidney injury",
+    "serious": "serious",
+    "received": "2025-09-11",
+    "country": "eu"
+  },
+  {
+    "case_id": 25789952,
+    "primary_reaction": "Drug ineffective",
+    "serious": "serious",
+    "received": "2025-09-11",
+    "country": "eu"
+  },
+  {
+    "case_id": 25790552,
+    "primary_reaction": "Dermatitis atopic",
+    "serious": "serious",
+    "received": "2025-09-11",
+    "country": "canada"
+  },
+  {
+    "case_id": 25798718,
+    "primary_reaction": "Bradycardia",
+    "serious": "serious",
+    "received": "2025-09-13",
+    "country": "eu"
+  },
+  {
+    "case_id": 25798751,
+    "primary_reaction": "Acute respiratory distress syndrome",
+    "serious": "serious",
+    "received": "2025-09-13",
+    "country": "eu"
+  },
+  {
+    "case_id": 25798821,
+    "primary_reaction": "Condition aggravated",
+    "serious": "serious",
+    "received": "2025-09-13",
+    "country": "eu"
+  },
+  {
+    "case_id": 25799020,
+    "primary_reaction": "Anxiety",
+    "serious": "serious",
+    "received": "2025-09-13",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 25799135,
+    "primary_reaction": "Anaemia",
+    "serious": "serious",
+    "received": "2025-09-13",
+    "country": "eu"
+  },
+  {
+    "case_id": 25799610,
+    "primary_reaction": "Drug interaction",
+    "serious": "serious",
+    "received": "2025-09-14",
+    "country": "eu"
+  },
+  {
+    "case_id": 25799644,
+    "primary_reaction": "Gout",
+    "serious": "serious",
+    "received": "2025-09-14",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 25801607,
+    "primary_reaction": "Pelvic pain",
+    "serious": "serious",
+    "received": "2025-09-15",
+    "country": "eu"
+  },
+  {
+    "case_id": 25801745,
+    "primary_reaction": "Metabolic acidosis",
+    "serious": "serious",
+    "received": "2025-09-15",
+    "country": "canada"
+  },
+  {
+    "case_id": 25801815,
+    "primary_reaction": "Gingival hypertrophy",
+    "serious": "serious",
+    "received": "2025-09-15",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 25802218,
+    "primary_reaction": "Hypokalaemia",
+    "serious": "serious",
+    "received": "2025-09-15",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 25805062,
+    "primary_reaction": "Drug intolerance",
+    "serious": "serious",
+    "received": "2025-09-16",
+    "country": "eu"
+  },
+  {
+    "case_id": 25805267,
+    "primary_reaction": "Pneumonitis",
+    "serious": "serious",
+    "received": "2025-09-16",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 25805853,
+    "primary_reaction": "Fall",
+    "serious": "serious",
+    "received": "2025-09-16",
+    "country": "eu"
+  },
+  {
+    "case_id": 25807053,
+    "primary_reaction": "Hypotension",
+    "serious": "serious",
+    "received": "2025-09-16",
+    "country": "eu"
+  },
+  {
+    "case_id": 25815498,
+    "primary_reaction": "Coma scale abnormal",
+    "serious": "serious",
+    "received": "2025-09-18",
+    "country": "eu"
+  },
+  {
+    "case_id": 25815504,
+    "primary_reaction": "Confusional state",
+    "serious": "serious",
+    "received": "2025-09-18",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 25816331,
+    "primary_reaction": "Confusional state",
+    "serious": "serious",
+    "received": "2025-09-18",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 25816737,
+    "primary_reaction": "Glossitis",
+    "serious": "serious",
+    "received": "2025-09-18",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 25817340,
+    "primary_reaction": "Acute kidney injury",
+    "serious": "serious",
+    "received": "2025-09-18",
+    "country": "eu"
+  },
+  {
+    "case_id": 25817510,
+    "primary_reaction": "Anaemia",
+    "serious": "serious",
+    "received": "2025-09-18",
+    "country": "eu"
+  },
+  {
+    "case_id": 25817526,
+    "primary_reaction": "Chronic inflammatory demyelinating polyradiculoneuropathy",
+    "serious": "serious",
+    "received": "2025-09-18",
+    "country": "eu"
+  },
+  {
+    "case_id": 25818402,
+    "primary_reaction": "Dizziness",
+    "serious": "serious",
+    "received": "2025-09-18",
+    "country": "eu"
+  },
+  {
+    "case_id": 25818451,
+    "primary_reaction": "Angina pectoris",
+    "serious": "serious",
+    "received": "2025-09-18",
+    "country": "eu"
+  },
+  {
+    "case_id": 25820563,
+    "primary_reaction": "Hypertension",
+    "serious": "serious",
+    "received": "2025-09-19",
+    "country": "eu"
+  },
+  {
+    "case_id": 25821892,
+    "primary_reaction": "Blood loss anaemia neonatal",
+    "serious": "serious",
+    "received": "2025-09-19",
+    "country": "canada"
+  },
+  {
+    "case_id": 25826878,
+    "primary_reaction": "Pneumonia",
+    "serious": "serious",
+    "received": "2025-09-20",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 25829019,
+    "primary_reaction": "Hypotension",
+    "serious": "serious",
+    "received": "2025-09-22",
+    "country": "eu"
+  },
+  {
+    "case_id": 25829287,
+    "primary_reaction": "Neurological symptom",
+    "serious": "serious",
+    "received": "2025-09-22",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 25829610,
+    "primary_reaction": "Contusion",
+    "serious": "serious",
+    "received": "2025-09-22",
+    "country": "canada"
+  },
+  {
+    "case_id": 25829806,
+    "primary_reaction": "Haematuria",
+    "serious": "serious",
+    "received": "2025-09-22",
+    "country": "canada"
+  },
+  {
+    "case_id": 25829975,
+    "primary_reaction": "Lip erosion",
+    "serious": "serious",
+    "received": "2025-09-22",
+    "country": "eu"
+  },
+  {
+    "case_id": 25830841,
+    "primary_reaction": "Arthralgia",
+    "serious": "serious",
+    "received": "2025-09-22",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 25831123,
+    "primary_reaction": "Cerebral haematoma",
+    "serious": "serious",
+    "received": "2025-09-22",
+    "country": "eu"
+  },
+  {
+    "case_id": 25835995,
+    "primary_reaction": "Chest pain",
+    "serious": "serious",
+    "received": "2025-09-23",
+    "country": "eu"
+  },
+  {
+    "case_id": 25839297,
+    "primary_reaction": "Drug ineffective",
+    "serious": "serious",
+    "received": "2025-09-24",
+    "country": "indonesia"
+  },
+  {
+    "case_id": 25839565,
+    "primary_reaction": "Gastrointestinal haemorrhage",
+    "serious": "serious",
+    "received": "2025-09-24",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 25847005,
+    "primary_reaction": "Coma scale abnormal",
+    "serious": "serious",
+    "received": "2025-09-25",
+    "country": "canada"
+  },
+  {
+    "case_id": 25852510,
+    "primary_reaction": "Hepatitis acute",
+    "serious": "serious",
+    "received": "2025-09-26",
+    "country": "eu"
+  },
+  {
+    "case_id": 25857209,
+    "primary_reaction": "Angina pectoris",
+    "serious": "serious",
+    "received": "2025-09-29",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 25857694,
+    "primary_reaction": "Pericardial effusion",
+    "serious": "serious",
+    "received": "2025-09-29",
+    "country": "canada"
+  },
+  {
+    "case_id": 25857706,
+    "primary_reaction": "Bradycardia",
+    "serious": "serious",
+    "received": "2025-09-29",
+    "country": "eu"
+  },
+  {
+    "case_id": 25858087,
+    "primary_reaction": "Acute kidney injury",
+    "serious": "serious",
+    "received": "2025-09-29",
+    "country": "eu"
+  },
+  {
+    "case_id": 25858101,
+    "primary_reaction": "Carotid artery occlusion",
+    "serious": "serious",
+    "received": "2025-09-29",
+    "country": "eu"
+  },
+  {
+    "case_id": 25862410,
+    "primary_reaction": "Aortic arteriosclerosis",
+    "serious": "serious",
+    "received": "2025-09-30",
+    "country": "canada"
+  },
+  {
+    "case_id": 25862611,
+    "primary_reaction": "Colitis microscopic",
+    "serious": "serious",
+    "received": "2025-09-30",
+    "country": "eu"
+  },
+  {
+    "case_id": 25867406,
+    "primary_reaction": "Pruritus",
+    "serious": "serious",
+    "received": "2025-10-01",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 25868162,
+    "primary_reaction": "Acute kidney injury",
+    "serious": "serious",
+    "received": "2025-10-01",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 25872465,
+    "primary_reaction": "Accident",
+    "serious": "serious",
+    "received": "2025-10-02",
+    "country": "canada"
+  },
+  {
+    "case_id": 25872501,
+    "primary_reaction": "Accidental overdose",
+    "serious": "serious",
+    "received": "2025-10-02",
+    "country": "eu"
+  },
+  {
+    "case_id": 25872586,
+    "primary_reaction": "Pancreatitis necrotising",
+    "serious": "serious",
+    "received": "2025-10-02",
+    "country": "eu"
+  },
+  {
+    "case_id": 25872668,
+    "primary_reaction": "Conjunctival irritation",
+    "serious": "serious",
+    "received": "2025-10-02",
+    "country": "eu"
+  },
+  {
+    "case_id": 25875603,
+    "primary_reaction": "Product administration error",
+    "serious": "serious",
+    "received": "2025-10-03",
+    "country": "eu"
+  },
+  {
+    "case_id": 25877069,
+    "primary_reaction": "Hypotension",
+    "serious": "serious",
+    "received": "2025-10-03",
+    "country": "eu"
+  },
+  {
+    "case_id": 25880211,
+    "primary_reaction": "Anger",
+    "serious": "serious",
+    "received": "2025-10-04",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 25880636,
+    "primary_reaction": "Migraine with aura",
+    "serious": "serious",
+    "received": "2025-10-04",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 25883655,
+    "primary_reaction": "Foetal growth restriction",
+    "serious": "serious",
+    "received": "2025-10-06",
+    "country": "eu"
+  },
+  {
+    "case_id": 25883849,
+    "primary_reaction": "Diarrhoea haemorrhagic",
+    "serious": "serious",
+    "received": "2025-10-06",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 25883946,
+    "primary_reaction": "Hepatitis cholestatic",
+    "serious": "serious",
+    "received": "2025-10-06",
+    "country": "eu"
+  },
+  {
+    "case_id": 25884142,
+    "primary_reaction": "Bradycardia",
+    "serious": "serious",
+    "received": "2025-10-06",
+    "country": "eu"
+  },
+  {
+    "case_id": 25884306,
+    "primary_reaction": "Haematuria",
+    "serious": "serious",
+    "received": "2025-10-06",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 25884439,
+    "primary_reaction": "Alopecia",
+    "serious": "serious",
+    "received": "2025-10-06",
+    "country": "eu"
+  },
+  {
+    "case_id": 25884461,
+    "primary_reaction": "Euglycaemic diabetic ketoacidosis",
+    "serious": "serious",
+    "received": "2025-10-06",
+    "country": "eu"
+  },
+  {
+    "case_id": 25888115,
+    "primary_reaction": "Aggression",
+    "serious": "serious",
+    "received": "2025-10-07",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 25888753,
+    "primary_reaction": "Pancytopenia",
+    "serious": "serious",
+    "received": "2025-10-07",
+    "country": "eu"
+  },
+  {
+    "case_id": 25888756,
+    "primary_reaction": "Lung disorder",
+    "serious": "serious",
+    "received": "2025-10-07",
+    "country": "eu"
+  },
+  {
+    "case_id": 25889670,
+    "primary_reaction": "Medication error",
+    "serious": "serious",
+    "received": "2025-10-07",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 25889823,
+    "primary_reaction": "Treatment failure",
+    "serious": "serious",
+    "received": "2025-10-07",
+    "country": "eu"
+  },
+  {
+    "case_id": 25889979,
+    "primary_reaction": "Arrhythmia",
+    "serious": "serious",
+    "received": "2025-10-07",
+    "country": "eu"
+  },
+  {
+    "case_id": 25890142,
+    "primary_reaction": "Epistaxis",
+    "serious": "serious",
+    "received": "2025-10-07",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 25893210,
+    "primary_reaction": "Atrioventricular block",
+    "serious": "serious",
+    "received": "2025-10-08",
+    "country": "eu"
+  },
+  {
+    "case_id": 25893794,
+    "primary_reaction": "Atrial fibrillation",
+    "serious": "serious",
+    "received": "2025-10-08",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 25895271,
+    "primary_reaction": "Pneumonitis",
+    "serious": "serious",
+    "received": "2025-10-08",
+    "country": "eu"
+  },
+  {
+    "case_id": 25895575,
+    "primary_reaction": "Electrocardiogram QT prolonged",
+    "serious": "serious",
+    "received": "2025-10-08",
+    "country": "eu"
+  },
+  {
+    "case_id": 25899124,
+    "primary_reaction": "Therapeutic product effect incomplete",
+    "serious": "serious",
+    "received": "2025-10-09",
+    "country": "eu"
+  },
+  {
+    "case_id": 25899198,
+    "primary_reaction": "Aggression",
+    "serious": "serious",
+    "received": "2025-10-09",
+    "country": "eu"
+  },
+  {
+    "case_id": 25899203,
+    "primary_reaction": "Drug interaction",
+    "serious": "serious",
+    "received": "2025-10-09",
+    "country": "eu"
+  },
+  {
+    "case_id": 25900475,
+    "primary_reaction": "Depressed mood",
+    "serious": "serious",
+    "received": "2025-10-09",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 25903938,
+    "primary_reaction": "Abdominal pain",
+    "serious": "serious",
+    "received": "2025-10-10",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 25904938,
+    "primary_reaction": "Febrile bone marrow aplasia",
+    "serious": "serious",
+    "received": "2025-10-10",
+    "country": "eu"
+  },
+  {
+    "case_id": 25905431,
+    "primary_reaction": "Atrioventricular block second degree",
+    "serious": "serious",
+    "received": "2025-10-10",
+    "country": "eu"
+  },
+  {
+    "case_id": 25905773,
+    "primary_reaction": "Acute kidney injury",
+    "serious": "serious",
+    "received": "2025-10-10",
+    "country": "eu"
+  },
+  {
+    "case_id": 25905855,
+    "primary_reaction": "Cerebellar haemorrhage",
+    "serious": "serious",
+    "received": "2025-10-10",
+    "country": "eu"
+  },
+  {
+    "case_id": 25912915,
+    "primary_reaction": "Plantar fasciitis",
+    "serious": "serious",
+    "received": "2025-10-13",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 25913053,
+    "primary_reaction": "Dyspnoea",
+    "serious": "serious",
+    "received": "2025-10-13",
+    "country": "eu"
+  },
+  {
+    "case_id": 25916674,
+    "primary_reaction": "Gastrooesophageal reflux disease",
+    "serious": "serious",
+    "received": "2025-10-14",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 25917511,
+    "primary_reaction": "Antiphospholipid syndrome",
+    "serious": "serious",
+    "received": "2025-10-14",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 25917764,
+    "primary_reaction": "Anaemia",
+    "serious": "serious",
+    "received": "2025-10-14",
+    "country": "eu"
+  },
+  {
+    "case_id": 25918547,
+    "primary_reaction": "Cutaneous vasculitis",
+    "serious": "serious",
+    "received": "2025-10-14",
+    "country": "eu"
+  },
+  {
+    "case_id": 25918660,
+    "primary_reaction": "Cholestasis",
+    "serious": "serious",
+    "received": "2025-10-14",
+    "country": "eu"
+  },
+  {
+    "case_id": 25922795,
+    "primary_reaction": "Neuropathy peripheral",
+    "serious": "serious",
+    "received": "2025-10-15",
+    "country": "eu"
+  },
+  {
+    "case_id": 25922962,
+    "primary_reaction": "Cholestasis",
+    "serious": "serious",
+    "received": "2025-10-15",
+    "country": "eu"
+  },
+  {
+    "case_id": 25923080,
+    "primary_reaction": "Acute kidney injury",
+    "serious": "serious",
+    "received": "2025-10-15",
+    "country": "eu"
+  },
+  {
+    "case_id": 25923212,
+    "primary_reaction": "Drug abuse",
+    "serious": "serious",
+    "received": "2025-10-15",
+    "country": "eu"
+  },
+  {
+    "case_id": 25923213,
+    "primary_reaction": "Hyponatraemia",
+    "serious": "serious",
+    "received": "2025-10-15",
+    "country": "eu"
+  },
+  {
+    "case_id": 25923395,
+    "primary_reaction": "Acute kidney injury",
+    "serious": "serious",
+    "received": "2025-10-15",
+    "country": "eu"
+  },
+  {
+    "case_id": 25924279,
+    "primary_reaction": "Renal failure",
+    "serious": "serious",
+    "received": "2025-10-15",
+    "country": "eu"
+  },
+  {
+    "case_id": 25927859,
+    "primary_reaction": "Generalised tonic-clonic seizure",
+    "serious": "serious",
+    "received": "2025-10-16",
+    "country": "eu"
+  },
+  {
+    "case_id": 25929827,
+    "primary_reaction": "Haematemesis",
+    "serious": "serious",
+    "received": "2025-10-16",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 25933055,
+    "primary_reaction": "Disease progression",
+    "serious": "serious",
+    "received": "2025-10-17",
+    "country": "eu"
+  },
+  {
+    "case_id": 25933899,
+    "primary_reaction": "Nightmare",
+    "serious": "serious",
+    "received": "2025-10-17",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 25934171,
+    "primary_reaction": "Subdural haematoma",
+    "serious": "serious",
+    "received": "2025-10-17",
+    "country": "eu"
+  },
+  {
+    "case_id": 25934202,
+    "primary_reaction": "Suicidal ideation",
+    "serious": "serious",
+    "received": "2025-10-17",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 25934251,
+    "primary_reaction": "Pancreatitis chronic",
+    "serious": "serious",
+    "received": "2025-10-17",
+    "country": "eu"
+  },
+  {
+    "case_id": 25934532,
+    "primary_reaction": "Atrioventricular block complete",
+    "serious": "serious",
+    "received": "2025-10-17",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 25937530,
+    "primary_reaction": "Alanine aminotransferase increased",
+    "serious": "serious",
+    "received": "2025-10-18",
+    "country": "eu"
+  },
+  {
+    "case_id": 25937620,
+    "primary_reaction": "Cognitive disorder",
+    "serious": "serious",
+    "received": "2025-10-18",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 25937648,
+    "primary_reaction": "Acute coronary syndrome",
+    "serious": "serious",
+    "received": "2025-10-18",
+    "country": "eu"
+  },
+  {
+    "case_id": 25937867,
+    "primary_reaction": "Anaemia",
+    "serious": "serious",
+    "received": "2025-10-18",
+    "country": "eu"
+  },
+  {
+    "case_id": 25942521,
+    "primary_reaction": "International normalised ratio increased",
+    "serious": "serious",
+    "received": "2025-10-21",
+    "country": "eu"
+  },
+  {
+    "case_id": 25943997,
+    "primary_reaction": "Brain fog",
+    "serious": "serious",
+    "received": "2025-10-21",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 25944056,
+    "primary_reaction": "Swollen tongue",
+    "serious": "serious",
+    "received": "2025-10-21",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 25946799,
+    "primary_reaction": "Device programming error",
+    "serious": "serious",
+    "received": "2025-10-22",
+    "country": "united states"
+  },
+  {
+    "case_id": 25952436,
+    "primary_reaction": "Pancreatitis acute",
+    "serious": "serious",
+    "received": "2025-10-23",
+    "country": "eu"
+  },
+  {
+    "case_id": 25954580,
+    "primary_reaction": "Condition aggravated",
+    "serious": "serious",
+    "received": "2025-10-24",
+    "country": "eu"
+  },
+  {
+    "case_id": 25955018,
+    "primary_reaction": "Aortic dilatation",
+    "serious": "serious",
+    "received": "2025-10-24",
+    "country": "canada"
+  },
+  {
+    "case_id": 25955228,
+    "primary_reaction": "Abdominal discomfort",
+    "serious": "serious",
+    "received": "2025-10-24",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 25955235,
+    "primary_reaction": "Dizziness",
+    "serious": "serious",
+    "received": "2025-10-24",
+    "country": "canada"
+  },
+  {
+    "case_id": 25955465,
+    "primary_reaction": "Swollen tongue",
+    "serious": "serious",
+    "received": "2025-10-24",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 25955466,
+    "primary_reaction": "Accidental exposure to product",
+    "serious": "serious",
+    "received": "2025-10-24",
+    "country": "eu"
+  },
+  {
+    "case_id": 25955530,
+    "primary_reaction": "Haematuria",
+    "serious": "serious",
+    "received": "2025-10-24",
+    "country": "eu"
+  },
+  {
+    "case_id": 25955552,
+    "primary_reaction": "Aphasia",
+    "serious": "serious",
+    "received": "2025-10-24",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 25956016,
+    "primary_reaction": "Pyrexia",
+    "serious": "serious",
+    "received": "2025-10-24",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 25956595,
+    "primary_reaction": "Wheezing",
+    "serious": "serious",
+    "received": "2025-10-24",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 25960740,
+    "primary_reaction": "Foetal growth restriction",
+    "serious": "serious",
+    "received": "2025-10-27",
+    "country": "eu"
+  },
+  {
+    "case_id": 25960741,
+    "primary_reaction": "Acute respiratory distress syndrome",
+    "serious": "serious",
+    "received": "2025-10-27",
+    "country": "eu"
+  },
+  {
+    "case_id": 25966305,
+    "primary_reaction": "Asthma",
+    "serious": "serious",
+    "received": "2025-10-28",
+    "country": "eu"
+  },
+  {
+    "case_id": 25966344,
+    "primary_reaction": "Device related thrombosis",
+    "serious": "serious",
+    "received": "2025-10-28",
+    "country": "eu"
+  },
+  {
+    "case_id": 25967352,
+    "primary_reaction": "Asthenia",
+    "serious": "serious",
+    "received": "2025-10-28",
+    "country": "canada"
+  },
+  {
+    "case_id": 25967612,
+    "primary_reaction": "Abdominal tenderness",
+    "serious": "serious",
+    "received": "2025-10-28",
+    "country": "canada"
+  },
+  {
+    "case_id": 25968033,
+    "primary_reaction": "Syncope",
+    "serious": "serious",
+    "received": "2025-10-28",
+    "country": "eu"
+  },
+  {
+    "case_id": 25968069,
+    "primary_reaction": "Aphonia",
+    "serious": "serious",
+    "received": "2025-10-28",
+    "country": "eu"
+  },
+  {
+    "case_id": 25968179,
+    "primary_reaction": "Colitis microscopic",
+    "serious": "serious",
+    "received": "2025-10-28",
+    "country": "eu"
+  },
+  {
+    "case_id": 25968362,
+    "primary_reaction": "Fall",
+    "serious": "serious",
+    "received": "2025-10-28",
+    "country": "eu"
+  },
+  {
+    "case_id": 25968486,
+    "primary_reaction": "Acute kidney injury",
+    "serious": "serious",
+    "received": "2025-10-28",
+    "country": "eu"
+  },
+  {
+    "case_id": 25968545,
+    "primary_reaction": "Eosinophil count increased",
+    "serious": "serious",
+    "received": "2025-10-28",
+    "country": "canada"
+  },
+  {
+    "case_id": 25969138,
+    "primary_reaction": "Malaise",
+    "serious": "serious",
+    "received": "2025-10-28",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 25972607,
+    "primary_reaction": "Interstitial lung disease",
+    "serious": "serious",
+    "received": "2025-10-29",
+    "country": "eu"
+  },
+  {
+    "case_id": 25973353,
+    "primary_reaction": "Acute kidney injury",
+    "serious": "serious",
+    "received": "2025-10-29",
+    "country": "eu"
+  },
+  {
+    "case_id": 25973398,
+    "primary_reaction": "Anaphylactic shock",
+    "serious": "serious",
+    "received": "2025-10-29",
+    "country": "eu"
+  },
+  {
+    "case_id": 25974465,
+    "primary_reaction": "Acute kidney injury",
+    "serious": "serious",
+    "received": "2025-10-29",
+    "country": "eu"
+  },
+  {
+    "case_id": 25978327,
+    "primary_reaction": "Hypotension",
+    "serious": "serious",
+    "received": "2025-10-30",
+    "country": "eu"
+  },
+  {
+    "case_id": 25978488,
+    "primary_reaction": "Dysphagia",
+    "serious": "serious",
+    "received": "2025-10-30",
+    "country": "eu"
+  },
+  {
+    "case_id": 25979265,
+    "primary_reaction": "Accidental overdose",
+    "serious": "serious",
+    "received": "2025-10-30",
+    "country": "eu"
+  },
+  {
+    "case_id": 25979408,
+    "primary_reaction": "Hyperhidrosis",
+    "serious": "serious",
+    "received": "2025-10-30",
+    "country": "eu"
+  },
+  {
+    "case_id": 25979414,
+    "primary_reaction": "Acute myocardial infarction",
+    "serious": "serious",
+    "received": "2025-10-30",
+    "country": "eu"
+  },
+  {
+    "case_id": 25982005,
+    "primary_reaction": "Bronchopulmonary aspergillosis",
+    "serious": "serious",
+    "received": "2025-10-31",
+    "country": "eu"
+  },
+  {
+    "case_id": 25982363,
+    "primary_reaction": "Subacute cutaneous lupus erythematosus",
+    "serious": "serious",
+    "received": "2025-10-31",
+    "country": "eu"
+  },
+  {
+    "case_id": 25985644,
+    "primary_reaction": "Anaphylactic reaction",
+    "serious": "serious",
+    "received": "2025-11-01",
+    "country": "canada"
+  },
+  {
+    "case_id": 25985696,
+    "primary_reaction": "Tachycardia",
+    "serious": "serious",
+    "received": "2025-11-01",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 25986361,
+    "primary_reaction": "Kidney infection",
+    "serious": "serious",
+    "received": "2025-11-01",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 25986750,
+    "primary_reaction": "Off label use",
+    "serious": "serious",
+    "received": "2025-11-01",
+    "country": "UA"
+  },
+  {
+    "case_id": 25988676,
+    "primary_reaction": "Dermatitis acneiform",
+    "serious": "serious",
+    "received": "2025-11-03",
+    "country": "eu"
+  },
+  {
+    "case_id": 25988690,
+    "primary_reaction": "Fournier^s gangrene",
+    "serious": "serious",
+    "received": "2025-11-03",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 25994857,
+    "primary_reaction": "Activated partial thromboplastin time prolonged",
+    "serious": "serious",
+    "received": "2025-11-04",
+    "country": "canada"
+  },
+  {
+    "case_id": 25994875,
+    "primary_reaction": "Abdominal discomfort",
+    "serious": "serious",
+    "received": "2025-11-04",
+    "country": "canada"
+  },
+  {
+    "case_id": 25995167,
+    "primary_reaction": "Blood electrolytes increased",
+    "serious": "serious",
+    "received": "2025-11-04",
+    "country": "canada"
+  },
+  {
+    "case_id": 25995338,
+    "primary_reaction": "Muscle rupture",
+    "serious": "serious",
+    "received": "2025-11-04",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 25995402,
+    "primary_reaction": "Blood pressure diastolic decreased",
+    "serious": "serious",
+    "received": "2025-11-04",
+    "country": "canada"
+  },
+  {
+    "case_id": 25997993,
+    "primary_reaction": "Chronic kidney disease",
+    "serious": "serious",
+    "received": "2025-11-05",
+    "country": "eu"
+  },
+  {
+    "case_id": 25998241,
+    "primary_reaction": "Angiodysplasia",
+    "serious": "serious",
+    "received": "2025-11-05",
+    "country": "canada"
+  },
+  {
+    "case_id": 25998516,
+    "primary_reaction": "Gastric haemorrhage",
+    "serious": "serious",
+    "received": "2025-11-05",
+    "country": "canada"
+  },
+  {
+    "case_id": 25999126,
+    "primary_reaction": "Eczema",
+    "serious": "serious",
+    "received": "2025-11-05",
+    "country": "canada"
+  },
+  {
+    "case_id": 25999164,
+    "primary_reaction": "Hypothyroidism",
+    "serious": "serious",
+    "received": "2025-11-05",
+    "country": "eu"
+  },
+  {
+    "case_id": 25999218,
+    "primary_reaction": "Anxiety",
+    "serious": "serious",
+    "received": "2025-11-05",
+    "country": "canada"
+  },
+  {
+    "case_id": 25999687,
+    "primary_reaction": "Acute kidney injury",
+    "serious": "serious",
+    "received": "2025-11-05",
+    "country": "canada"
+  },
+  {
+    "case_id": 25999849,
+    "primary_reaction": "Clostridium difficile colitis",
+    "serious": "serious",
+    "received": "2025-11-05",
+    "country": "canada"
+  },
+  {
+    "case_id": 25999864,
+    "primary_reaction": "Clostridium difficile colitis",
+    "serious": "serious",
+    "received": "2025-11-05",
+    "country": "canada"
+  },
+  {
+    "case_id": 26002837,
+    "primary_reaction": "Clostridium difficile infection",
+    "serious": "serious",
+    "received": "2025-11-06",
+    "country": "canada"
+  },
+  {
+    "case_id": 26003429,
+    "primary_reaction": "Medication error",
+    "serious": "serious",
+    "received": "2025-11-06",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 26003435,
+    "primary_reaction": "Pneumonia aspiration",
+    "serious": "serious",
+    "received": "2025-11-06",
+    "country": "eu"
+  },
+  {
+    "case_id": 26006197,
+    "primary_reaction": "Abdominal pain",
+    "serious": "serious",
+    "received": "2025-11-06",
+    "country": "canada"
+  },
+  {
+    "case_id": 26006245,
+    "primary_reaction": "Accidental poisoning",
+    "serious": "serious",
+    "received": "2025-11-06",
+    "country": "eu"
+  },
+  {
+    "case_id": 26013967,
+    "primary_reaction": "Pancreatitis acute",
+    "serious": "serious",
+    "received": "2025-11-08",
+    "country": "eu"
+  },
+  {
+    "case_id": 26013968,
+    "primary_reaction": "Arrhythmia",
+    "serious": "serious",
+    "received": "2025-11-08",
+    "country": "eu"
+  },
+  {
+    "case_id": 26016360,
+    "primary_reaction": "Blood pressure inadequately controlled",
+    "serious": "serious",
+    "received": "2025-11-10",
+    "country": "canada"
+  },
+  {
+    "case_id": 26017794,
+    "primary_reaction": "International normalised ratio increased",
+    "serious": "serious",
+    "received": "2025-11-10",
+    "country": "eu"
+  },
+  {
+    "case_id": 26019451,
+    "primary_reaction": "Abortion spontaneous",
+    "serious": "serious",
+    "received": "2025-11-10",
+    "country": "eu"
+  },
+  {
+    "case_id": 26024642,
+    "primary_reaction": "Cardiac dysfunction",
+    "serious": "serious",
+    "received": "2025-11-11",
+    "country": "eu"
+  },
+  {
+    "case_id": 26029134,
+    "primary_reaction": "Muscular weakness",
+    "serious": "serious",
+    "received": "2025-11-12",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 26029811,
+    "primary_reaction": "C-reactive protein increased",
+    "serious": "serious",
+    "received": "2025-11-12",
+    "country": "eu"
+  },
+  {
+    "case_id": 26030772,
+    "primary_reaction": "Eczema",
+    "serious": "serious",
+    "received": "2025-11-12",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 26030778,
+    "primary_reaction": "Blood pressure increased",
+    "serious": "serious",
+    "received": "2025-11-12",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 26031817,
+    "primary_reaction": "Hepatitis",
+    "serious": "serious",
+    "received": "2025-11-12",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 26032679,
+    "primary_reaction": "Circulatory collapse",
+    "serious": "serious",
+    "received": "2025-11-12",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 26032731,
+    "primary_reaction": "Atrial fibrillation",
+    "serious": "serious",
+    "received": "2025-11-12",
+    "country": "eu"
+  },
+  {
+    "case_id": 26032735,
+    "primary_reaction": "Hyponatraemia",
+    "serious": "serious",
+    "received": "2025-11-12",
+    "country": "eu"
+  },
+  {
+    "case_id": 26034227,
+    "primary_reaction": "Chest pain",
+    "serious": "serious",
+    "received": "2025-11-12",
+    "country": "eu"
+  },
+  {
+    "case_id": 26034345,
+    "primary_reaction": "Atrioventricular block complete",
+    "serious": "serious",
+    "received": "2025-11-12",
+    "country": "eu"
+  },
+  {
+    "case_id": 26038706,
+    "primary_reaction": "Disorientation",
+    "serious": "serious",
+    "received": "2025-11-13",
+    "country": "eu"
+  },
+  {
+    "case_id": 26039356,
+    "primary_reaction": "Accidental overdose",
+    "serious": "serious",
+    "received": "2025-11-13",
+    "country": "eu"
+  },
+  {
+    "case_id": 26044504,
+    "primary_reaction": "Thrombocytopenia",
+    "serious": "serious",
+    "received": "2025-11-14",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 26048949,
+    "primary_reaction": "Arthralgia",
+    "serious": "serious",
+    "received": "2025-11-15",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 26048967,
+    "primary_reaction": "Atrial fibrillation",
+    "serious": "serious",
+    "received": "2025-11-15",
+    "country": "eu"
+  },
+  {
+    "case_id": 26058398,
+    "primary_reaction": "Arthralgia",
+    "serious": "serious",
+    "received": "2025-11-18",
+    "country": "eu"
+  },
+  {
+    "case_id": 26059255,
+    "primary_reaction": "Pemphigoid",
+    "serious": "serious",
+    "received": "2025-11-18",
+    "country": "eu"
+  },
+  {
+    "case_id": 26061711,
+    "primary_reaction": "Pneumocystis jirovecii pneumonia",
+    "serious": "serious",
+    "received": "2025-11-18",
+    "country": "eu"
+  },
+  {
+    "case_id": 26061723,
+    "primary_reaction": "Anxiety",
+    "serious": "serious",
+    "received": "2025-11-18",
+    "country": "canada"
+  },
+  {
+    "case_id": 26068196,
+    "primary_reaction": "Aggression",
+    "serious": "serious",
+    "received": "2025-11-20",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 26068890,
+    "primary_reaction": "Cerebellar syndrome",
+    "serious": "serious",
+    "received": "2025-11-20",
+    "country": "eu"
+  },
+  {
+    "case_id": 26068904,
+    "primary_reaction": "Abdominal distension",
+    "serious": "serious",
+    "received": "2025-11-20",
+    "country": "canada"
+  },
+  {
+    "case_id": 26068967,
+    "primary_reaction": "Blood cholesterol increased",
+    "serious": "serious",
+    "received": "2025-11-20",
+    "country": "canada"
+  },
+  {
+    "case_id": 26069696,
+    "primary_reaction": "Hypokalaemia",
+    "serious": "serious",
+    "received": "2025-11-20",
+    "country": "eu"
+  },
+  {
+    "case_id": 26073225,
+    "primary_reaction": "Aggression",
+    "serious": "serious",
+    "received": "2025-11-21",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 26073757,
+    "primary_reaction": "Anal incontinence",
+    "serious": "serious",
+    "received": "2025-11-21",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 26073988,
+    "primary_reaction": "Cholestasis",
+    "serious": "serious",
+    "received": "2025-11-21",
+    "country": "eu"
+  },
+  {
+    "case_id": 26078483,
+    "primary_reaction": "Abdominal discomfort",
+    "serious": "serious",
+    "received": "2025-11-23",
+    "country": "canada"
+  },
+  {
+    "case_id": 26086713,
+    "primary_reaction": "Abdominal pain upper",
+    "serious": "serious",
+    "received": "2025-11-25",
+    "country": "eu"
+  },
+  {
+    "case_id": 26086717,
+    "primary_reaction": "Abdominal pain",
+    "serious": "serious",
+    "received": "2025-11-25",
+    "country": "canada"
+  },
+  {
+    "case_id": 26086924,
+    "primary_reaction": "Gastric ulcer",
+    "serious": "serious",
+    "received": "2025-11-25",
+    "country": "canada"
+  },
+  {
+    "case_id": 26090652,
+    "primary_reaction": "Bradycardia",
+    "serious": "serious",
+    "received": "2025-11-26",
+    "country": "eu"
+  },
+  {
+    "case_id": 26090986,
+    "primary_reaction": "Ectopic pregnancy",
+    "serious": "serious",
+    "received": "2025-11-26",
+    "country": NaN
+  },
+  {
+    "case_id": 26091135,
+    "primary_reaction": "Acute kidney injury",
+    "serious": "serious",
+    "received": "2025-11-26",
+    "country": "eu"
+  },
+  {
+    "case_id": 26091142,
+    "primary_reaction": "Fall",
+    "serious": "serious",
+    "received": "2025-11-26",
+    "country": "eu"
+  },
+  {
+    "case_id": 26091803,
+    "primary_reaction": "Hyperkalaemia",
+    "serious": "serious",
+    "received": "2025-11-26",
+    "country": "eu"
+  },
+  {
+    "case_id": 26091944,
+    "primary_reaction": "Alopecia",
+    "serious": "serious",
+    "received": "2025-11-26",
+    "country": "eu"
+  },
+  {
+    "case_id": 26095046,
+    "primary_reaction": "Bronchitis",
+    "serious": "serious",
+    "received": "2025-11-27",
+    "country": "eu"
+  },
+  {
+    "case_id": 26095769,
+    "primary_reaction": "Burning sensation",
+    "serious": "serious",
+    "received": "2025-11-27",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 26096759,
+    "primary_reaction": "Embolism",
+    "serious": "serious",
+    "received": "2025-11-27",
+    "country": "eu"
+  },
+  {
+    "case_id": 26097095,
+    "primary_reaction": "Cellulitis",
+    "serious": "serious",
+    "received": "2025-11-27",
+    "country": "eu"
+  },
+  {
+    "case_id": 26099986,
+    "primary_reaction": "Therapy non-responder",
+    "serious": "serious",
+    "received": "2025-11-28",
+    "country": "eu"
+  },
+  {
+    "case_id": 26100980,
+    "primary_reaction": "Muscle fatigue",
+    "serious": "serious",
+    "received": "2025-11-28",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 26103693,
+    "primary_reaction": "Fistula",
+    "serious": "serious",
+    "received": "2025-11-29",
+    "country": NaN
+  },
+  {
+    "case_id": 26105609,
+    "primary_reaction": "Eosinophilia",
+    "serious": "serious",
+    "received": "2025-12-01",
+    "country": "eu"
+  },
+  {
+    "case_id": 26105664,
+    "primary_reaction": "Anaemia",
+    "serious": "serious",
+    "received": "2025-12-01",
+    "country": "eu"
+  },
+  {
+    "case_id": 26106064,
+    "primary_reaction": "Drug interaction",
+    "serious": "serious",
+    "received": "2025-12-01",
+    "country": "eu"
+  },
+  {
+    "case_id": 26115443,
+    "primary_reaction": "Aggression",
+    "serious": "serious",
+    "received": "2025-12-03",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 26115569,
+    "primary_reaction": "Swelling face",
+    "serious": "serious",
+    "received": "2025-12-03",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 26115696,
+    "primary_reaction": "Anaemia",
+    "serious": "serious",
+    "received": "2025-12-03",
+    "country": "eu"
+  },
+  {
+    "case_id": 26115793,
+    "primary_reaction": "Abdominal pain upper",
+    "serious": "serious",
+    "received": "2025-12-03",
+    "country": "canada"
+  },
+  {
+    "case_id": 26116128,
+    "primary_reaction": "Aortic thrombosis",
+    "serious": "serious",
+    "received": "2025-12-03",
+    "country": "eu"
+  },
+  {
+    "case_id": 26116333,
+    "primary_reaction": "Cerebrovascular accident",
+    "serious": "serious",
+    "received": "2025-12-03",
+    "country": NaN
+  },
+  {
+    "case_id": 26119618,
+    "primary_reaction": "Shock haemorrhagic",
+    "serious": "serious",
+    "received": "2025-12-04",
+    "country": "eu"
+  },
+  {
+    "case_id": 26119634,
+    "primary_reaction": "Cardiac failure",
+    "serious": "serious",
+    "received": "2025-12-04",
+    "country": "eu"
+  },
+  {
+    "case_id": 26119660,
+    "primary_reaction": "Atypical femur fracture",
+    "serious": "serious",
+    "received": "2025-12-04",
+    "country": NaN
+  },
+  {
+    "case_id": 26119674,
+    "primary_reaction": "Miosis",
+    "serious": "serious",
+    "received": "2025-12-04",
+    "country": "eu"
+  },
+  {
+    "case_id": 26120650,
+    "primary_reaction": "Arrhythmia",
+    "serious": "serious",
+    "received": "2025-12-04",
+    "country": "eu"
+  },
+  {
+    "case_id": 26120681,
+    "primary_reaction": "BRASH syndrome",
+    "serious": "serious",
+    "received": "2025-12-04",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 26124757,
+    "primary_reaction": "Intentional overdose",
+    "serious": "serious",
+    "received": "2025-12-05",
+    "country": NaN
+  },
+  {
+    "case_id": 26125807,
+    "primary_reaction": "Mania",
+    "serious": "serious",
+    "received": "2025-12-05",
+    "country": "eu"
+  },
+  {
+    "case_id": 26128203,
+    "primary_reaction": "Arthralgia",
+    "serious": "serious",
+    "received": "2025-12-07",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 26128233,
+    "primary_reaction": "Colitis",
+    "serious": "serious",
+    "received": "2025-12-07",
+    "country": "canada"
+  },
+  {
+    "case_id": 26129227,
+    "primary_reaction": "Joint swelling",
+    "serious": "serious",
+    "received": "2025-12-08",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 26129228,
+    "primary_reaction": "Asthenia",
+    "serious": "serious",
+    "received": "2025-12-08",
+    "country": NaN
+  },
+  {
+    "case_id": 26129452,
+    "primary_reaction": "Hypocalcaemia",
+    "serious": "serious",
+    "received": "2025-12-08",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 26133873,
+    "primary_reaction": "Priapism",
+    "serious": "serious",
+    "received": "2025-12-09",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 26134287,
+    "primary_reaction": "Pruritus",
+    "serious": "serious",
+    "received": "2025-12-09",
+    "country": "eu"
+  },
+  {
+    "case_id": 26134289,
+    "primary_reaction": "Asthma",
+    "serious": "serious",
+    "received": "2025-12-09",
+    "country": "eu"
+  },
+  {
+    "case_id": 26134485,
+    "primary_reaction": "Ischaemic stroke",
+    "serious": "serious",
+    "received": "2025-12-09",
+    "country": "eu"
+  },
+  {
+    "case_id": 26134590,
+    "primary_reaction": "Hyponatraemia",
+    "serious": "serious",
+    "received": "2025-12-09",
+    "country": "eu"
+  },
+  {
+    "case_id": 26134776,
+    "primary_reaction": "Accidental overdose",
+    "serious": "serious",
+    "received": "2025-12-09",
+    "country": "eu"
+  },
+  {
+    "case_id": 26135051,
+    "primary_reaction": "Toxicity to various agents",
+    "serious": "serious",
+    "received": "2025-12-09",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 26138560,
+    "primary_reaction": "Arteriosclerosis",
+    "serious": "serious",
+    "received": "2025-12-10",
+    "country": "eu"
+  },
+  {
+    "case_id": 26138789,
+    "primary_reaction": "Drug abuse",
+    "serious": "serious",
+    "received": "2025-12-10",
+    "country": "eu"
+  },
+  {
+    "case_id": 26138825,
+    "primary_reaction": "Fall",
+    "serious": "serious",
+    "received": "2025-12-10",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 26139427,
+    "primary_reaction": "Bradycardia",
+    "serious": "serious",
+    "received": "2025-12-10",
+    "country": "united states"
+  },
+  {
+    "case_id": 26143609,
+    "primary_reaction": "Acute kidney injury",
+    "serious": "serious",
+    "received": "2025-12-11",
+    "country": "eu"
+  },
+  {
+    "case_id": 26144428,
+    "primary_reaction": "Dyspnoea",
+    "serious": "serious",
+    "received": "2025-12-11",
+    "country": "eu"
+  },
+  {
+    "case_id": 26144528,
+    "primary_reaction": "Delirium",
+    "serious": "serious",
+    "received": "2025-12-11",
+    "country": "eu"
+  },
+  {
+    "case_id": 26148598,
+    "primary_reaction": "Liver disorder",
+    "serious": "serious",
+    "received": "2025-12-12",
+    "country": "eu"
+  },
+  {
+    "case_id": 26148703,
+    "primary_reaction": "Diabetic ketoacidosis",
+    "serious": "serious",
+    "received": "2025-12-12",
+    "country": "eu"
+  },
+  {
+    "case_id": 26148939,
+    "primary_reaction": "Diarrhoea",
+    "serious": "serious",
+    "received": "2025-12-12",
+    "country": "eu"
+  },
+  {
+    "case_id": 26149269,
+    "primary_reaction": "Bradycardia",
+    "serious": "serious",
+    "received": "2025-12-12",
+    "country": "eu"
+  },
+  {
+    "case_id": 26152300,
+    "primary_reaction": "Hypokalaemia",
+    "serious": "serious",
+    "received": "2025-12-14",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 26152417,
+    "primary_reaction": "Arthralgia",
+    "serious": "serious",
+    "received": "2025-12-14",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 26153118,
+    "primary_reaction": "Death",
+    "serious": "serious",
+    "received": "2025-12-14",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 26153496,
+    "primary_reaction": "Freezing phenomenon",
+    "serious": "serious",
+    "received": "2025-12-14",
+    "country": "canada"
+  },
+  {
+    "case_id": 26154927,
+    "primary_reaction": "Epilepsy",
+    "serious": "serious",
+    "received": "2025-12-15",
+    "country": "eu"
+  },
+  {
+    "case_id": 26159073,
+    "primary_reaction": "Abnormal weight gain",
+    "serious": "serious",
+    "received": "2025-12-16",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 26160330,
+    "primary_reaction": "Anaemia",
+    "serious": "serious",
+    "received": "2025-12-16",
+    "country": "eu"
+  },
+  {
+    "case_id": 26160801,
+    "primary_reaction": "Cholestasis",
+    "serious": "serious",
+    "received": "2025-12-16",
+    "country": "eu"
+  },
+  {
+    "case_id": 26160824,
+    "primary_reaction": "Pruritus",
+    "serious": "serious",
+    "received": "2025-12-16",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 26166592,
+    "primary_reaction": "Chest injury",
+    "serious": "serious",
+    "received": "2025-12-17",
+    "country": "eu"
+  },
+  {
+    "case_id": 26168076,
+    "primary_reaction": "Pneumonia",
+    "serious": "serious",
+    "received": "2025-12-17",
+    "country": "eu"
+  },
+  {
+    "case_id": 26168521,
+    "primary_reaction": "Retroperitoneal haematoma",
+    "serious": "serious",
+    "received": "2025-12-17",
+    "country": "eu"
+  },
+  {
+    "case_id": 26168629,
+    "primary_reaction": "Interstitial lung disease",
+    "serious": "serious",
+    "received": "2025-12-17",
+    "country": "eu"
+  },
+  {
+    "case_id": 26168760,
+    "primary_reaction": "Jaundice cholestatic",
+    "serious": "serious",
+    "received": "2025-12-17",
+    "country": "eu"
+  },
+  {
+    "case_id": 26172584,
+    "primary_reaction": "Drug interaction",
+    "serious": "serious",
+    "received": "2025-12-18",
+    "country": "china"
+  },
+  {
+    "case_id": 26172911,
+    "primary_reaction": "Nightmare",
+    "serious": "serious",
+    "received": "2025-12-18",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 26172919,
+    "primary_reaction": "Atrial fibrillation",
+    "serious": "serious",
+    "received": "2025-12-18",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 26173526,
+    "primary_reaction": "Erectile dysfunction",
+    "serious": "serious",
+    "received": "2025-12-18",
+    "country": NaN
+  },
+  {
+    "case_id": 26174489,
+    "primary_reaction": "Drug interaction",
+    "serious": "serious",
+    "received": "2025-12-18",
+    "country": "eu"
+  },
+  {
+    "case_id": 26178177,
+    "primary_reaction": "Confusional state",
+    "serious": "serious",
+    "received": "2025-12-19",
+    "country": "eu"
+  },
+  {
+    "case_id": 26178704,
+    "primary_reaction": "Idiopathic interstitial pneumonia",
+    "serious": "serious",
+    "received": "2025-12-19",
+    "country": "eu"
+  },
+  {
+    "case_id": 26179438,
+    "primary_reaction": "Erythema",
+    "serious": "serious",
+    "received": "2025-12-19",
+    "country": "eu"
+  },
+  {
+    "case_id": 26179555,
+    "primary_reaction": "Acute kidney injury",
+    "serious": "serious",
+    "received": "2025-12-19",
+    "country": "eu"
+  },
+  {
+    "case_id": 26179782,
+    "primary_reaction": "Neuralgia",
+    "serious": "serious",
+    "received": "2025-12-19",
+    "country": "eu"
+  },
+  {
+    "case_id": 26180072,
+    "primary_reaction": "Atrial fibrillation",
+    "serious": "serious",
+    "received": "2025-12-19",
+    "country": "eu"
+  },
+  {
+    "case_id": 26183187,
+    "primary_reaction": "Hypotension",
+    "serious": "serious",
+    "received": "2025-12-21",
+    "country": "eu"
+  },
+  {
+    "case_id": 26183191,
+    "primary_reaction": "Muscle spasms",
+    "serious": "serious",
+    "received": "2025-12-21",
+    "country": "eu"
+  },
+  {
+    "case_id": 26183404,
+    "primary_reaction": "Acute kidney injury",
+    "serious": "serious",
+    "received": "2025-12-21",
+    "country": "eu"
+  },
+  {
+    "case_id": 26193595,
+    "primary_reaction": "Acute kidney injury",
+    "serious": "serious",
+    "received": "2025-12-24",
+    "country": "canada"
+  },
+  {
+    "case_id": 26196758,
+    "primary_reaction": "Arrhythmic storm",
+    "serious": "serious",
+    "received": "2025-12-24",
+    "country": "eu"
+  },
+  {
+    "case_id": 26196949,
+    "primary_reaction": "Anaemia",
+    "serious": "serious",
+    "received": "2025-12-24",
+    "country": "eu"
+  },
+  {
+    "case_id": 26198785,
+    "primary_reaction": "Cardiac arrest",
+    "serious": "serious",
+    "received": "2025-12-25",
+    "country": "eu"
+  },
+  {
+    "case_id": 26198835,
+    "primary_reaction": "Blood pressure increased",
+    "serious": "serious",
+    "received": "2025-12-25",
+    "country": "eu"
+  },
+  {
+    "case_id": 26198856,
+    "primary_reaction": "Hyponatraemia",
+    "serious": "serious",
+    "received": "2025-12-25",
+    "country": "eu"
+  },
+  {
+    "case_id": 26198861,
+    "primary_reaction": "Renal failure",
+    "serious": "serious",
+    "received": "2025-12-25",
+    "country": "eu"
+  },
+  {
+    "case_id": 26199166,
+    "primary_reaction": "Hypokalaemia",
+    "serious": "serious",
+    "received": "2025-12-25",
+    "country": "eu"
+  },
+  {
+    "case_id": 26199224,
+    "primary_reaction": "Crohn^s disease",
+    "serious": "serious",
+    "received": "2025-12-25",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 26201254,
+    "primary_reaction": "Atypical femur fracture",
+    "serious": "serious",
+    "received": "2025-12-26",
+    "country": "canada"
+  },
+  {
+    "case_id": 26201786,
+    "primary_reaction": "Hypoaesthesia oral",
+    "serious": "serious",
+    "received": "2025-12-26",
+    "country": "eu"
+  },
+  {
+    "case_id": 26202851,
+    "primary_reaction": "Pancytopenia",
+    "serious": "serious",
+    "received": "2025-12-26",
+    "country": "eu"
+  },
+  {
+    "case_id": 26202882,
+    "primary_reaction": "Medication error",
+    "serious": "serious",
+    "received": "2025-12-26",
+    "country": "united kingdom"
+  },
+  {
+    "case_id": 26203219,
+    "primary_reaction": "Acute kidney injury",
+    "serious": "serious",
+    "received": "2025-12-26",
+    "country": "eu"
+  },
+  {
+    "case_id": 26203300,
+    "primary_reaction": "Blood test abnormal",
+    "serious": "serious",
+    "received": "2025-12-26",
+    "country": "canada"
+  }
+]
